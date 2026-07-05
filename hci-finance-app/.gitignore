@@ -1,0 +1,14 @@
+# Dependencies / build
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# Secrets / env (Firebase + Gemini keys live here, never committed)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store

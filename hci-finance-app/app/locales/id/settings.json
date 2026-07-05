@@ -1,0 +1,145 @@
+{
+  "profile": {
+    "title": "Profil",
+    "tagline": "Akunmu di Compass.",
+    "section": {
+      "identity": "IDENTITAS",
+      "goal": "TUJUAN",
+      "activity": "AKTIVITAS"
+    },
+    "memberSince": "Bergabung sejak",
+    "daysUsing": "Hari pakai Compass",
+    "daysUsing_one": "{{count}} hari",
+    "daysUsing_other": "{{count}} hari",
+    "transactionsLogged": "Transaksi tercatat",
+    "noTransactionsYet": "Belum ada transaksi. Tap tombol + untuk catat transaksi baru.",
+    "settingsLink": "Pengaturan",
+    "settingsLinkDescription": "Tema, bahasa, keluar",
+    "you": "Kamu",
+    "goal": {
+      "label": "Lagi mikirin",
+      "placeholder": "Beli motor, Lebaran 2027, dana darurat…",
+      "empty": "Belum ada tujuan",
+      "setCta": "Tambah tujuan",
+      "edit": "Ubah tujuan",
+      "save": "Simpan",
+      "saving": "Menyimpan…",
+      "cancel": "Batal",
+      "saveFailed": "Gagal menyimpan tujuan."
+    },
+    "errors": {
+      "updateNameTitle": "Tidak bisa update nama",
+      "updateNameFallback": "Update gagal."
+    },
+    "actions": {
+      "editName": "Ubah nama tampilan",
+      "saveName": "Simpan nama",
+      "cancelEdit": "Batal ubah"
+    }
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "tagline": "Tema, bahasa, keamanan, dan akun.",
+    "section": {
+      "preferences": "PREFERENSI",
+      "theme": "TEMA",
+      "language": "BAHASA",
+      "security": "KEAMANAN",
+      "notifications": "NOTIFIKASI",
+      "account": "AKUN"
+    },
+    "theme": {
+      "light": "Terang",
+      "dark": "Gelap",
+      "system": "Sistem",
+      "setTo": "Atur tema ke {{label}}"
+    },
+    "language": {
+      "id": "Bahasa",
+      "en": "English",
+      "setTo": "Atur bahasa ke {{label}}"
+    },
+    "display": {
+      "idrLabel": "Tampilkan dalam IDR di semua tempat",
+      "idrHint": "Transaksi dan akun mata uang asing tampil dengan nilai IDR di baris utama, dan nilai asli di bawahnya. Awalnya mati — hanya tampil dalam mata uang asli."
+    },
+    "security": {
+      "biometricLabel": "Buka pakai biometrik",
+      "biometricHint": "Wajibkan Face ID / Touch ID / sidik jari untuk membuka Compass di perangkat ini. Pengaturan ini diabaikan di web.",
+      "encryptedCacheLabel": "Cache terenkripsi",
+      "encryptedCacheHint": "Enkripsi data lokal di perangkat ini.",
+      "comingInV3": "Segera hadir"
+    },
+    "notifications": {
+      "permissionDeniedTitle": "Notifikasi diblokir",
+      "permissionDeniedBody": "Compass perlu izin notifikasi untuk kirim pengingat. Buka Pengaturan HP → Notifikasi → Compass untuk mengaktifkan.",
+      "daily": {
+        "label": "Pengingat catat transaksi",
+        "hint": "Notifikasi harian untuk catat pengeluaran hari ini, di jam yang kamu pilih.",
+        "timeLabel": "Waktu pengingat",
+        "times": {
+          "0800": "Pagi",
+          "1200": "Siang",
+          "2000": "Malam"
+        },
+        "notifTitle": "Catat pengeluaran hari ini",
+        "notifBody": "Hari ini gimana? Buka Compass buat catat transaksi."
+      },
+      "budget": {
+        "label": "Peringatan budget",
+        "hint": "Beri tahu saat budget kategori melewati ambang batas bulanan.",
+        "thresholdLabel": "Beri tahu saat",
+        "notifTitle": "Peringatan budget: {{categoryName}}",
+        "notifBody": "Budget {{categoryName}} kamu sudah {{percent}}% — {{spent}} dari {{limit}}."
+      },
+      "goal": {
+        "label": "Pengingat target",
+        "hint": "Beri tahu 7 hari dan 1 hari sebelum tanggal target.",
+        "notifTitle": "Pengingat target: {{goalName}}",
+        "notifBody7d": "Target {{goalName}} 7 hari lagi. Kamu sudah nabung {{progress}} dari {{target}}.",
+        "notifBody1d": "Target {{goalName}} besok. Kamu sudah nabung {{progress}} dari {{target}}."
+      }
+    },
+    "account": {
+      "deleteLabel": "Hapus akun",
+      "deleteHelp": "Hapus semua data Compass-mu secara permanen.",
+      "deleteConfirmTitle": "Hapus akun selamanya?",
+      "deleteConfirmBody": "Semua akun, transaksi, budget, dan kategori akan terhapus. Akun login kamu juga dihapus. Tidak bisa dibatalkan.",
+      "deleteConfirmAction": "Hapus selamanya",
+      "deleting": "Menghapus akun…",
+      "deleteFailedTitle": "Akun belum sepenuhnya terhapus",
+      "requiresRecentLoginBody": "Datamu sudah dihapus, tapi demi keamanan kami belum bisa hapus akun login-mu. Masuk sekali lagi dengan email yang sama, lalu tap Hapus akun lagi untuk menyelesaikan."
+    },
+    "signOut": "Keluar",
+    "signingOut": "Keluar…",
+    "errors": {
+      "signOutTitle": "Gagal keluar",
+      "signOutFallback": "Gagal keluar."
+    },
+    "actions": {
+      "backToProfile": "Kembali ke Profil"
+    }
+  },
+  "biometric": {
+    "lockScreen": {
+      "title": "Compass terkunci",
+      "body": "Konfirmasi identitasmu untuk lanjut. Kamu bisa keluar di bawah jika biometrik tidak tersedia sekarang.",
+      "unlock": "Buka kunci",
+      "unlocking": "Menunggu konfirmasi…",
+      "signOut": "Keluar saja"
+    }
+  },
+  "fx": {
+    "label": "Kurs mata uang diperbarui",
+    "usingFallback": "pakai snapshot offline",
+    "justNow": "baru saja",
+    "minutesAgo_one": "{{count}} menit lalu",
+    "minutesAgo_other": "{{count}} menit lalu",
+    "hoursAgo_one": "{{count}} jam lalu",
+    "hoursAgo_other": "{{count}} jam lalu",
+    "daysAgo_one": "{{count}} hari lalu",
+    "daysAgo_other": "{{count}} hari lalu",
+    "refreshNow": "Perbarui sekarang",
+    "refreshing": "Memperbarui…"
+  }
+}
