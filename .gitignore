@@ -1,0 +1,30 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+a.out
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Node (HCI app)
+node_modules/
+.expo/
+dist/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
