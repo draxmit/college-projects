@@ -1,0 +1,725 @@
+Age,Gender,Weight,Height,HeightM,Medication Status,Alcohol or Drug Use,EEG Abnormality Detected,MRI/CT Scan Result,Seizure Frequency,Seizure Duration,Seizure Type,Aura Before Seizure,Loss of Consciousness,Muscle Stiffness,Jerky Movements,Postictal Confusion,Blank Stare Episodes,Eye Rolling,Stress or Anxiety Before Episode,Lack of Sleep Before Episode,Flashing Lights Sensitivity,Loud Sound Sensitivity,Missed Medication,Family History of Epilepsy,Head Injury History,Brain Tumor,History of Stroke,Genetic Disorder,Developmental Delay (in Children),ConstantCol,Epilepsy Type
+,Male,"""48.3""",168.2,1.682,On Medication,Yes,Yes,Normal,1,60,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,N/A,Generalized
+,Female,"""56.0""",174.5,1.745,On Medication,No,Yes,Abnormal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,Yes,Yes,No,No,No,N/A,Generalized
+36.0,Female,"""44.8""",156.2,1.5619999999999998,On Medication,No,Yes,Abnormal,3,30,Tonic-Clonic,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,N/A,Generalized
+32.0,Female,"""70.4""",180.4,1.804,Not on Medication,No,Yes,Not Done,0,60,Focal,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+29.0,Male,"""54.5""",161.7,1.617,On Medication,No,Yes,Not Done,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes,No,Yes,No,No,No,N/A,Generalized
+,FEMALE,"""62.1""",168.0,1.68,On Medication,,Yes,Abnormal,1,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+55.0,Male,"""88.4""",166.3,1.663,On Medication,No,Yes,Normal,3,30,Generalized,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+4.0,Female,"""62.0""",165.6,1.656,On Medication,No,No,Not Done,0,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,No,N/A,Generalized
+,Male,"""93.7""",175.7,1.757,On Medication,No,Yes,Abnormal,1,90,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+72.0,Male,"""87.3""",173.8,1.7380000000000002,On Medication,No,Yes,Abnormal,1,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+26.0,,"""48.5""",169.9,1.699,On Medication,No,Yes,Normal,0,60,Focal,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,No,N/A,Focal
+70.0,Female,"""54.0""",170.8,1.7080000000000002,On Medication,No,Yes,Not Done,1,60,Focal,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,N/A,Focal
+54.0,Female,"""80.8""",171.5,1.715,On Medication,Yes,Yes,Abnormal,1,120,Focal,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,N/A,Focal
+58.0,Male,"""56.0""",172.6,1.726,On Medication,No,Yes,Abnormal,5,30,Focal,Yes,No,No,Yes,No,No,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+,Male,"""60.9""",174.5,1.745,Not on Medication,No,Yes,Abnormal,5,60,Focal,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+,FEMALE,"""87.6""",169.0,1.69,Not on Medication,No,Yes,Abnormal,2,60,Tonic-Clonic,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+1.0,Female,"""66.6""",172.3,1.723,On Medication,No,No,Normal,0,120,Focal,Yes,No,No,No,No,No,No,Yes,No,No,No,No,No,Yes,No,No,Yes,No,N/A,Focal
+55.0,Female,"""68.0""",163.6,1.636,On Medication,No,Yes,Normal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+36.0,Male,"""54.4""",150.9,1.5090000000000001,On Medication,No,Yes,Not Done,1,90,Focal,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+20.0,Male,"""67.9""",155.2,1.5519999999999998,On Medication,No,Yes,Abnormal,2,30,Focal,No,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+28.0,Female,"""73.6""",147.5,1.475,On Medication,No,Yes,Abnormal,1,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+12.0,Male,"""57.2""",179.1,1.791,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+49.0,Female,"""64.3""",171.7,1.7169999999999999,On Medication,No,Yes,Normal,0,90,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+45.0,Male,"""67.9""",165.5,1.655,On Medication,No,Yes,Abnormal,5,30,Focal,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,N/A,Focal
+78.0,Female,"""56.6""",168.8,1.6880000000000002,Not on Medication,Yes,No,Normal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+,Female,"""42.1""",158.1,1.581,Not on Medication,No,Yes,Not Done,0,90,Tonic-Clonic,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+,Female,"""61.7""",165.3,1.653,On Medication,No,Yes,Abnormal,0,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+16.0,Male,"""81.4""",163.9,1.639,On Medication,No,Yes,Abnormal,1,90,Generalized,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+49.0,Male,"""64.6""",176.7,1.767,On Medication,No,Yes,Abnormal,1,90,Focal,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+11.0,FEMALE,"""59.8""",161.5,1.615,,No,Yes,Normal,0,60,Focal,Yes,No,No,No,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,Yes,N/A,Focal
+71.0,Female,"""78.7""",168.5,1.685,On Medication,No,Yes,Not Done,0,60,Focal,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+38.0,Female,"""81.6""",176.9,1.7690000000000001,On Medication,No,Yes,Not Done,3,60,Focal,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Focal
+80.0,Male,,150.6,1.506,On Medication,No,Yes,Abnormal,1,30,Focal,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+999.0,femle,"""76.4""",167.8,1.6780000000000002,On Medication,No,Yes,Abnormal,1,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,N/A,Generalized
+74.0,Male,"""64.7""",170.5,1.705,Not on Medication,No,Yes,Abnormal,1,90,Generalized,No,No,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+25.0,Female,"""59.7""",169.5,1.695,On Medication,Yes,No,Normal,2,60,Focal,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,N/A,Focal
+,Male,"""54.0""",177.4,1.774,On Medication,No,Yes,Abnormal,2,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,Yes,Yes,No,No,Yes,No,No,N/A,Generalized
+38.0,Female,"""102.0""",162.0,1.62,Not on Medication,No,No,Abnormal,10,60,Focal,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,N/A,Focal
+49.0,Male,"""83.0""",158.4,1.584,On Medication,No,No,Normal,3,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+,,,170.0,1.7,NA,No,Yes,Abnormal,2,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+47.0,Female,"""84.3""",160.8,1.608,On Medication,No,Yes,Normal,2,30,Absence,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+21.0,Male,"""42.1""",177.6,1.776,Not on Medication,,Yes,Abnormal,3,30,Focal,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+48.0,Male,,163.8,1.6380000000000001,On Medication,No,Yes,Abnormal,1,60,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+46.0,Male,"""72.7""",159.7,1.597,On Medication,No,Yes,Abnormal,0,90,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+27.0,Female,"""64.7""",157.5,1.575,On Medication,Yes,Yes,Not Done,2,120,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+35.0,Male,"""54.0""",156.9,1.569,Not on Medication,No,Yes,Normal,1,30,Focal,Yes,No,No,No,No,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+10.0,Female,"""55.3""",157.0,1.57,On Medication,No,Yes,Not Done,3,30,Focal,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,N/A,Focal
+22.0,Male,"""63.8""",169.5,1.695,Not on Medication,No,Yes,Abnormal,5,30,Focal,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+69.0,Female,"""50.0""",160.0,1.6,On Medication,No,Yes,Normal,3,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+60.0,,"""78.5""",167.1,1.671,,Yes,Yes,Abnormal,2,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+35.0,Female,"""51.6""",158.3,1.5830000000000002,On Medication,Yes,Yes,Normal,5,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+,Male,"""63.5""",165.2,1.652,,No,Yes,Normal,1,30,Focal,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+,Male,"""61.0""",179.3,1.7930000000000001,Not on Medication,No,Yes,Abnormal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,N/A,Generalized
+8.0,Female,"""40.6""",177.7,1.777,On Medication,No,Yes,Normal,0,30,Generalized,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+30.0,,"""41.9""",150.1,1.501,On Medication,No,Yes,Normal,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+5.0,Female,"""94.4""",176.3,1.7630000000000001,On Medication,,Yes,Not Done,0,90,Absence,Yes,No,No,Yes,No,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+9.0,Female,"""40.2""",177.0,1.77,On Medication,,Yes,Abnormal,3,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,N/A,Generalized
+28.0,FEMALE,"""55.6""",165.2,1.652,,,Yes,Normal,3,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+,Male,"""60.9""",168.7,1.6869999999999998,On Medication,No,Yes,Normal,5,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Yes,No,N/A,Generalized
+64.0,Female,,167.4,1.6740000000000002,Not on Medication,No,Yes,Normal,10,120,Focal,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+51.0,Male,"""72.5""",176.4,1.764,On Medication,No,Yes,Normal,0,60,Generalized,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+,femle,"""62.0""",152.7,1.527,On Medication,Yes,No,Not Done,2,120,Tonic-Clonic,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+19.0,Female,"""55.4""",169.9,1.699,On Medication,No,Yes,Normal,1,120,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,N/A,Generalized
+32.0,,"""80.6""",172.4,1.724,On Medication,No,Yes,Normal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+72.0,Male,"""49.1""",153.0,1.53,,No,Yes,Abnormal,0,60,Generalized,Yes,No,No,Yes,Yes,No,No,Yes,No,No,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+75.0,,"""59.5""",166.4,1.6640000000000001,,No,Yes,Normal,1,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,N/A,Generalized
+55.0,FEMALE,"""70.2""",164.5,1.645,On Medication,,Yes,Normal,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,No,N/A,Generalized
+,male ,"""45.5""",173.3,1.733,,No,No,Not Done,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,Yes,No,No,No,N/A,Generalized
+52.0,Female,"""81.9""",161.7,1.617,On Medication,No,Yes,Normal,1,90,Tonic-Clonic,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,N/A,Generalized
+29.0,Female,"""97.1""",157.5,1.575,On Medication,No,Yes,Normal,1,60,Focal,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,Yes,No,N/A,Focal
+18.0,Female,"""67.0""",166.6,1.666,On Medication,Yes,Yes,Abnormal,1,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+66.0,Female,"""67.6""",166.6,1.666,On Medication,No,Yes,Normal,2,90,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+64.0,,"""62.8""",159.1,1.591,On Medication,No,Yes,Normal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,N/A,Generalized
+15.0,Female,"""69.0""",180.1,1.801,On Medication,No,Yes,Abnormal,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+21.0,Female,"""54.5""",170.8,1.7080000000000002,On Medication,No,Yes,Normal,2,30,Focal,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,Yes,Yes,No,N/A,Focal
+55.0,Male,"""76.4""",171.1,1.7109999999999999,Not on Medication,No,Yes,Normal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+,male ,"""71.1""",154.8,1.548,On Medication,No,Yes,Abnormal,3,90,Focal,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,N/A,Focal
+49.0,,"""62.3""",149.5,1.495,On Medication,Yes,Yes,Normal,0,30,Generalized,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+77.0,,"""85.3""",167.8,1.6780000000000002,On Medication,No,Yes,Abnormal,0,60,Focal,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+60.0,Male,,164.3,1.643,On Medication,No,Yes,Normal,10,30,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+68.0,Male,"""56.8""",173.3,1.733,Not on Medication,,Yes,Abnormal,0,60,Focal,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+33.0,,"""64.5""",155.9,1.5590000000000002,Not on Medication,Yes,Yes,Normal,1,60,Generalized,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+71.0,Male,"""65.8""",159.9,1.599,On Medication,No,Yes,Normal,0,30,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,Yes,Yes,N/A,Generalized
+69.0,Female,"""39.4""",149.5,1.495,Not on Medication,No,Yes,Abnormal,0,90,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+35.0,Female,,173.1,1.7309999999999999,Not on Medication,No,Yes,Not Done,0,30,Generalized,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+44.0,Female,"""36.4""",156.4,1.564,On Medication,Yes,Yes,Abnormal,1,30,Focal,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+15.0,Male,"""37.0""",161.1,1.611,Not on Medication,Yes,Yes,Not Done,2,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+38.0,Female,"""44.4""",157.9,1.579,On Medication,No,Yes,Normal,1,30,Focal,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+34.0,Male,"""58.1""",158.1,1.581,On Medication,No,Yes,Not Done,5,30,Focal,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+65.0,Male,"""78.4""",183.3,1.8330000000000002,Not on Medication,No,Yes,Not Done,2,90,Focal,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+,male ,"""78.5""",169.5,1.695,,,Yes,Abnormal,0,60,Focal,Yes,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+39.0,Female,"""74.1""",192.7,1.9269999999999998,On Medication,No,Yes,Not Done,1,60,Focal,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+65.0,Male,"""91.0""",172.0,1.72,On Medication,No,Yes,Abnormal,3,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+78.0,male ,"""94.6""",164.8,1.6480000000000001,On Medication,No,Yes,Normal,2,60,Focal,No,No,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+26.0,Female,"""57.2""",161.6,1.6159999999999999,On Medication,No,Yes,Normal,1,30,Focal,Yes,Yes,No,No,No,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+,femle,"""86.8""",183.1,1.831,On Medication,No,Yes,Not Done,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+48.0,Female,,179.9,1.7990000000000002,NA,,No,Not Done,0,90,Focal,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+21.0,Female,"""54.9""",161.0,1.61,On Medication,No,Yes,Abnormal,3,60,Focal,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+68.0,Female,"""67.6""",151.6,1.516,On Medication,Yes,Yes,Normal,1,120,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+1.0,Male,"""49.8""",159.8,1.598,On Medication,No,Yes,Abnormal,1,60,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+77.0,FEMALE,"""72.5""",159.7,1.597,On Medication,,Yes,Normal,1,60,Focal,Yes,No,Yes,No,No,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+,femle,"""62.0""",185.7,1.857,On Medication,No,Yes,Normal,1,90,Focal,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+63.0,Male,"""37.4""",164.7,1.6469999999999998,On Medication,Yes,Yes,Abnormal,5,30,Focal,No,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+3.0,Male,"""72.8""",146.7,1.4669999999999999,On Medication,,Yes,Abnormal,0,60,Focal,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+15.0,Female,"""74.7""",161.4,1.614,,No,Yes,Abnormal,3,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,Yes,N/A,Generalized
+47.0,Female,,181.2,1.8119999999999998,NA,No,Yes,Abnormal,5,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+31.0,Female,"""77.7""",176.5,1.765,On Medication,No,Yes,Abnormal,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+8.0,Female,"""61.7""",155.7,1.557,Not on Medication,Yes,Yes,Normal,0,30,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+73.0,Female,"""67.2""",162.1,1.621,Not on Medication,No,Yes,Not Done,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+11.0,,"""64.8""",174.2,1.742,On Medication,Yes,Yes,Abnormal,0,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No,N/A,Generalized
+63.0,Female,"""55.4""",156.1,1.561,On Medication,No,Yes,Abnormal,2,30,Focal,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No,N/A,Focal
+9.0,Female,,159.5,1.595,On Medication,No,No,Not Done,2,90,Generalized,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+69.0,Male,"""82.7""",181.7,1.817,On Medication,No,Yes,Abnormal,0,60,Tonic-Clonic,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+17.0,Male,"""69.5""",164.0,1.64,On Medication,No,Yes,Normal,3,120,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+71.0,Female,"""78.3""",172.6,1.726,Not on Medication,No,Yes,Normal,1,90,Generalized,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+34.0,Female,"""112.3""",153.8,1.538,On Medication,No,Yes,Abnormal,1,120,Generalized,No,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,N/A,Generalized
+68.0,Male,"""65.3""",169.7,1.6969999999999998,On Medication,No,Yes,Abnormal,0,60,Focal,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,N/A,Focal
+78.0,Female,"""37.2""",172.8,1.7280000000000002,On Medication,Yes,Yes,Normal,2,60,Focal,Yes,No,No,No,No,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Focal
+55.0,,"""75.5""",193.1,1.931,On Medication,Yes,Yes,Abnormal,3,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+70.0,Female,"""73.4""",163.3,1.633,On Medication,No,Yes,Normal,1,120,Absence,No,No,No,Yes,Yes,No,No,No,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+26.0,,"""89.4""",161.3,1.6130000000000002,NA,Yes,No,Normal,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+40.0,Female,"""74.3""",181.4,1.814,Not on Medication,No,Yes,Normal,1,60,Focal,Yes,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+,Female,"""62.6""",174.4,1.744,On Medication,No,Yes,Normal,0,120,Focal,No,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+57.0,male ,"""61.2""",159.6,1.5959999999999999,Not on Medication,No,Yes,Not Done,1,30,Generalized,No,No,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+67.0,Female,"""68.7""",149.8,1.4980000000000002,On Medication,No,Yes,Abnormal,1,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+58.0,Female,"""80.9""",167.0,1.67,On Medication,No,No,Normal,1,90,Focal,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,N/A,Focal
+16.0,Male,"""49.9""",159.1,1.591,On Medication,No,Yes,Normal,2,30,Generalized,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+32.0,Female,"""49.2""",166.3,1.663,On Medication,No,No,Abnormal,0,30,Generalized,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,Yes,N/A,Generalized
+29.0,Male,,154.2,1.5419999999999998,Not on Medication,No,Yes,Abnormal,5,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+9.0,Male,,159.4,1.594,On Medication,No,Yes,Abnormal,3,30,Absence,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+44.0,Female,"""57.5""",169.4,1.694,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+3.0,Male,"""69.8""",163.4,1.6340000000000001,On Medication,No,Yes,Normal,2,120,Focal,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+71.0,Female,"""61.8""",176.8,1.768,On Medication,No,Yes,Abnormal,0,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+30.0,Male,"""52.0""",161.6,1.6159999999999999,On Medication,,Yes,Abnormal,2,90,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+29.0,Female,"""64.3""",169.9,1.699,Not on Medication,,Yes,Normal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+1.0,Male,"""79.6""",163.9,1.639,On Medication,No,Yes,Abnormal,0,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+10.0,FEMALE,"""63.1""",162.6,1.626,Not on Medication,,Yes,Normal,2,60,Focal,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+30.0,Female,"""58.1""",154.2,1.5419999999999998,On Medication,,Yes,Not Done,1,60,Focal,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+5.0,Female,"""34.7""",136.7,1.367,On Medication,No,Yes,Not Done,1,120,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+43.0,Female,"""55.4""",181.7,1.817,On Medication,Yes,Yes,Normal,2,90,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+10.0,Male,"""43.3""",160.2,1.6019999999999999,On Medication,No,Yes,Abnormal,2,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+66.0,Male,"""55.9""",170.9,1.709,Not on Medication,No,Yes,Not Done,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,Yes,No,No,N/A,Generalized
+31.0,Female,"""47.2""",164.5,1.645,On Medication,No,Yes,Abnormal,3,120,Tonic-Clonic,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,Yes,No,N/A,Generalized
+63.0,Male,"""48.6""",133.2,1.3319999999999999,Not on Medication,,Yes,Normal,0,120,Focal,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+74.0,Male,"""67.2""",159.8,1.598,On Medication,No,Yes,Normal,10,30,Focal,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+74.0,Female,"""53.4""",181.1,1.811,Not on Medication,No,Yes,Normal,1,90,Generalized,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+61.0,Other,"""57.2""",178.3,1.7830000000000001,On Medication,No,No,Not Done,0,60,Focal,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No,No,Yes,No,No,No,Yes,No,N/A,Focal
+61.0,Male,"""80.9""",167.0,1.67,On Medication,No,Yes,Normal,2,30,Focal,Yes,Yes,No,No,No,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+53.0,Female,"""51.1""",155.4,1.554,Not on Medication,No,Yes,Normal,10,60,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+25.0,Male,,177.9,1.7790000000000001,Not on Medication,No,Yes,Abnormal,5,120,Generalized,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+13.0,Female,"""46.5""",177.5,1.775,Not on Medication,No,Yes,Normal,0,60,Absence,Yes,No,No,No,No,No,No,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+56.0,Female,"""74.1""",149.4,1.494,On Medication,No,Yes,Normal,0,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+60.0,Male,"""64.4""",147.5,1.475,On Medication,No,Yes,Abnormal,1,30,Focal,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+7.0,Female,"""71.9""",167.3,1.673,On Medication,No,Yes,Normal,0,90,Generalized,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+13.0,Female,"""49.6""",165.6,1.656,On Medication,,Yes,Normal,1,60,Tonic-Clonic,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+8.0,,"""98.2""",168.9,1.689,On Medication,No,Yes,Normal,5,90,Generalized,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+,Male,"""79.6""",157.5,1.575,On Medication,No,Yes,Normal,5,30,Generalized,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+32.0,Female,"""40.9""",158.0,1.58,On Medication,No,Yes,Normal,0,30,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+25.0,Female,,164.8,1.6480000000000001,On Medication,No,No,Abnormal,3,30,Focal,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+25.0,male ,"""74.6""",173.0,1.73,,No,Yes,Not Done,5,90,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+69.0,Male,"""59.0""",154.7,1.547,On Medication,No,Yes,Normal,2,30,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+18.0,Male,"""62.4""",140.9,1.409,Not on Medication,No,Yes,Normal,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+55.0,Female,"""95.0""",176.4,1.764,On Medication,No,No,Normal,1,90,Focal,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,N/A,Focal
+24.0,Female,"""25.7""",152.1,1.521,On Medication,No,No,Abnormal,0,30,Focal,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+36.0,Female,"""76.0""",165.6,1.656,Not on Medication,No,Yes,Normal,5,60,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,Yes,N/A,Generalized
+,,"""55.0""",157.2,1.5719999999999998,Not on Medication,No,Yes,Abnormal,10,90,Generalized,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+32.0,Male,"""95.5""",169.7,1.6969999999999998,Not on Medication,No,Yes,Not Done,1,120,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+10.0,Female,"""65.0""",159.7,1.597,On Medication,No,Yes,Abnormal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,N/A,Generalized
+57.0,male ,"""81.9""",147.6,1.476,,Yes,Yes,Normal,0,90,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+13.0,Female,"""60.2""",170.4,1.704,,No,Yes,Normal,5,60,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+7.0,Male,"""85.8""",160.5,1.605,Not on Medication,No,Yes,Normal,3,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+70.0,Male,"""61.8""",179.2,1.7919999999999998,On Medication,No,No,Normal,0,30,Focal,Yes,No,No,No,No,No,No,No,No,Yes,No,No,Yes,No,Yes,No,No,No,N/A,Focal
+2.0,Female,"""70.6""",173.5,1.735,On Medication,No,Yes,Abnormal,5,120,Tonic-Clonic,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,Yes,N/A,Generalized
+12.0,Female,"""60.2""",140.9,1.409,On Medication,No,Yes,Abnormal,2,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No,N/A,Generalized
+31.0,Male,"""31.0""",162.9,1.629,On Medication,No,Yes,Normal,10,60,Focal,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+22.0,Male,"""56.4""",158.8,1.588,,No,Yes,Normal,2,60,Focal,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""46.2""",166.7,1.6669999999999998,Not on Medication,No,Yes,Normal,1,60,Tonic-Clonic,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+63.0,Male,"""65.5""",167.7,1.6769999999999998,On Medication,No,Yes,Normal,0,30,Generalized,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+62.0,Female,"""42.6""",143.8,1.4380000000000002,On Medication,No,Yes,Normal,1,60,Focal,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes,No,No,N/A,Focal
+28.0,Male,"""55.2""",161.1,1.611,On Medication,Yes,Yes,Abnormal,1,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+52.0,Male,"""71.8""",175.1,1.751,On Medication,No,Yes,Not Done,1,30,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+8.0,Female,"""59.0""",169.9,1.699,On Medication,,Yes,Not Done,3,120,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Generalized
+22.0,Male,"""85.4""",182.9,1.829,On Medication,No,Yes,Normal,1,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+49.0,Female,"""98.1""",159.1,1.591,On Medication,No,Yes,Not Done,5,30,Focal,Yes,No,Yes,No,No,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+,male ,,154.6,1.546,On Medication,No,Yes,Not Done,0,30,Focal,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+34.0,Male,,145.9,1.459,On Medication,No,Yes,Abnormal,3,90,Focal,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+59.0,Female,"""82.8""",158.1,1.581,On Medication,No,No,Abnormal,2,60,Focal,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+55.0,Female,"""75.5""",163.8,1.6380000000000001,On Medication,No,Yes,Normal,2,30,Generalized,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,No,N/A,Generalized
+72.0,FEMALE,"""73.3""",161.6,1.6159999999999999,Not on Medication,No,Yes,Normal,2,60,Focal,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+63.0,Male,"""64.8""",171.8,1.7180000000000002,On Medication,No,Yes,Not Done,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+25.0,male ,"""54.1""",164.0,1.64,,No,Yes,Normal,1,60,Focal,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+38.0,Male,"""99.4""",183.7,1.837,On Medication,No,Yes,Normal,1,30,Focal,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+,male ,"""77.4""",158.7,1.587,,No,Yes,Normal,0,60,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+75.0,Female,"""59.6""",172.4,1.724,On Medication,No,Yes,Normal,5,60,Focal,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+70.0,Male,"""72.6""",169.4,1.694,On Medication,No,Yes,Abnormal,2,30,Generalized,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+41.0,Female,"""51.1""",163.9,1.639,On Medication,Yes,Yes,Normal,0,60,Tonic-Clonic,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+,Male,"""78.5""",176.2,1.7619999999999998,Not on Medication,No,Yes,Abnormal,2,120,Focal,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+75.0,Male,,178.4,1.784,Not on Medication,No,Yes,Abnormal,1,120,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+62.0,,"""85.3""",160.3,1.6030000000000002,,No,Yes,Abnormal,3,60,Focal,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,N/A,Focal
+65.0,Male,"""31.2""",168.4,1.6840000000000002,Not on Medication,No,Yes,Normal,1,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,N/A,Generalized
+,FEMALE,"""37.6""",171.2,1.712,On Medication,,Yes,Abnormal,1,30,Tonic-Clonic,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+8.0,Male,"""73.9""",190.4,1.9040000000000001,On Medication,No,Yes,Abnormal,1,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,Yes,No,N/A,Generalized
+66.0,Female,"""78.2""",154.9,1.5490000000000002,On Medication,Yes,Yes,Abnormal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,Yes,No,No,No,Yes,No,N/A,Generalized
+11.0,femle,"""89.9""",162.6,1.626,On Medication,No,Yes,Abnormal,0,60,Generalized,No,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+24.0,FEMALE,"""60.7""",167.5,1.675,On Medication,No,Yes,Normal,2,60,Focal,No,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+77.0,Female,"""87.7""",169.1,1.6909999999999998,On Medication,No,Yes,Normal,0,60,Generalized,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+,Male,"""74.3""",183.1,1.831,Not on Medication,Yes,Yes,Normal,10,30,Focal,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+31.0,Male,"""66.6""",164.1,1.641,On Medication,Yes,Yes,Abnormal,0,60,Focal,Yes,No,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+16.0,,"""76.0""",167.4,1.6740000000000002,On Medication,No,Yes,Abnormal,3,60,Focal,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+,femle,"""86.1""",169.8,1.6980000000000002,Not on Medication,No,Yes,Normal,1,30,Tonic-Clonic,No,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+32.0,Male,"""70.2""",169.9,1.699,On Medication,No,Yes,Abnormal,2,60,Tonic-Clonic,Yes,Yes,Yes,No,Yes,No,No,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+75.0,Male,"""65.2""",151.6,1.516,Not on Medication,,Yes,Normal,0,90,Focal,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+77.0,male ,"""55.7""",159.1,1.591,On Medication,No,Yes,Normal,0,60,Focal,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,N/A,Focal
+6.0,Male,"""69.4""",183.3,1.8330000000000002,On Medication,Yes,Yes,Normal,1,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,femle,"""69.1""",185.4,1.854,Not on Medication,No,Yes,Normal,5,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+67.0,Female,"""67.9""",170.4,1.704,On Medication,Yes,Yes,Abnormal,2,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Generalized
+41.0,Male,,158.3,1.5830000000000002,On Medication,No,Yes,Normal,0,30,Focal,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+,Female,"""89.1""",178.5,1.785,On Medication,No,Yes,Abnormal,3,60,Focal,No,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+27.0,male ,"""80.7""",181.0,1.81,On Medication,Yes,Yes,Not Done,3,120,Tonic-Clonic,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+41.0,Male,"""23.2""",176.0,1.76,,No,Yes,Normal,1,60,Focal,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,No,N/A,Focal
+31.0,Female,,170.3,1.703,On Medication,No,No,Abnormal,2,60,Focal,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,Yes,No,No,Yes,No,No,N/A,Focal
+34.0,Male,"""46.1""",173.8,1.7380000000000002,Not on Medication,No,Yes,Abnormal,1,90,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+51.0,Male,"""73.7""",165.9,1.659,On Medication,No,Yes,Normal,5,90,Focal,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+17.0,Male,"""77.4""",172.0,1.72,Not on Medication,No,Yes,Not Done,0,60,Absence,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+59.0,Male,"""78.2""",157.7,1.577,On Medication,No,Yes,Normal,1,60,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+41.0,Female,"""83.9""",171.5,1.715,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes,N/A,Generalized
+2.0,Male,"""78.1""",189.3,1.893,,No,No,Normal,2,30,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+59.0,Male,"""66.8""",160.8,1.608,On Medication,No,Yes,Abnormal,2,90,Absence,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+80.0,Male,"""62.7""",157.3,1.5730000000000002,Not on Medication,No,Yes,Abnormal,1,60,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+73.0,FEMALE,"""53.8""",170.1,1.7009999999999998,On Medication,No,Yes,Abnormal,0,90,Generalized,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+13.0,Male,"""73.4""",152.8,1.528,Not on Medication,No,Yes,Not Done,2,90,Generalized,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+10.0,,"""55.7""",156.2,1.5619999999999998,,No,Yes,Normal,2,60,Tonic-Clonic,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+69.0,Female,"""53.4""",179.3,1.7930000000000001,On Medication,Yes,Yes,Normal,0,60,Focal,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,N/A,Focal
+65.0,Male,"""56.9""",146.0,1.46,On Medication,No,Yes,Normal,2,60,Generalized,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+34.0,,"""59.6""",171.2,1.712,On Medication,Yes,Yes,Normal,1,30,Generalized,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+17.0,Male,"""68.1""",157.2,1.5719999999999998,On Medication,No,Yes,Abnormal,1,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No,N/A,Generalized
+45.0,Female,"""42.7""",144.5,1.445,On Medication,No,Yes,Normal,0,60,Generalized,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+32.0,Male,"""70.7""",159.1,1.591,On Medication,No,Yes,Normal,2,90,Focal,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,N/A,Focal
+37.0,Male,"""45.3""",168.9,1.689,On Medication,No,Yes,Abnormal,0,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+21.0,,"""34.0""",165.9,1.659,,Yes,Yes,Not Done,1,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+57.0,Male,,164.6,1.646,,No,Yes,Normal,2,90,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+70.0,Female,"""74.3""",179.6,1.796,On Medication,Yes,Yes,Abnormal,1,30,Generalized,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+39.0,Male,"""61.3""",168.3,1.683,On Medication,No,Yes,Abnormal,10,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,N/A,Generalized
+39.0,Male,,186.9,1.869,Not on Medication,No,Yes,Normal,1,120,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+18.0,Male,"""63.7""",158.1,1.581,,No,No,Abnormal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+34.0,Male,"""50.0""",159.8,1.598,On Medication,No,No,Normal,1,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,N/A,Generalized
+14.0,femle,"""66.3""",160.1,1.601,On Medication,,Yes,Normal,10,30,Focal,Yes,No,No,No,No,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,No,N/A,Focal
+71.0,,"""54.3""",158.0,1.58,On Medication,,No,Abnormal,10,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,N/A,Generalized
+,Male,"""53.0""",167.2,1.672,Not on Medication,,Yes,Abnormal,10,30,Generalized,No,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,N/A,Generalized
+,Female,"""75.2""",171.7,1.7169999999999999,On Medication,No,Yes,Normal,5,90,Focal,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Focal
+37.0,Male,"""58.8""",180.0,1.8,On Medication,No,No,Normal,0,60,Focal,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+78.0,Male,"""58.6""",160.1,1.601,Not on Medication,No,Yes,Abnormal,1,60,Generalized,No,No,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+27.0,Female,"""86.3""",163.8,1.6380000000000001,On Medication,No,Yes,Not Done,0,90,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+44.0,Female,"""82.2""",177.2,1.7719999999999998,Not on Medication,,No,Normal,5,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+27.0,FEMALE,"""66.1""",153.4,1.534,On Medication,,No,Abnormal,0,120,Focal,Yes,No,Yes,No,No,No,Yes,No,No,Yes,No,No,No,No,No,Yes,No,No,N/A,Focal
+34.0,Male,"""75.9""",155.2,1.5519999999999998,On Medication,No,Yes,Not Done,2,60,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+65.0,Female,"""57.4""",137.0,1.37,Not on Medication,No,Yes,Normal,0,60,Focal,Yes,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+33.0,Male,"""53.6""",160.1,1.601,On Medication,No,Yes,Normal,5,90,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+7.0,Male,"""61.2""",167.5,1.675,On Medication,No,Yes,Abnormal,5,120,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+55.0,FEMALE,"""42.9""",175.6,1.756,On Medication,Yes,Yes,Normal,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+36.0,Male,"""77.1""",186.9,1.869,On Medication,No,Yes,Not Done,0,90,Focal,Yes,No,No,Yes,No,No,No,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+1.0,Female,"""50.4""",151.5,1.515,Not on Medication,No,Yes,Abnormal,1,30,Tonic-Clonic,No,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,Yes,No,No,No,No,Yes,N/A,Generalized
+43.0,FEMALE,"""56.5""",159.1,1.591,On Medication,,Yes,Normal,1,30,Focal,Yes,No,No,No,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+34.0,Female,"""85.3""",141.4,1.4140000000000001,On Medication,No,Yes,Abnormal,0,120,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+21.0,FEMALE,"""38.3""",159.7,1.597,On Medication,,Yes,Not Done,1,90,Absence,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+57.0,,"""76.7""",153.8,1.538,On Medication,No,Yes,Not Done,3,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Generalized
+,,"""62.8""",175.8,1.758,On Medication,No,Yes,Abnormal,0,60,Focal,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+72.0,Male,"""51.8""",150.6,1.506,Not on Medication,No,Yes,Normal,1,60,Focal,No,Yes,Yes,No,No,No,Yes,No,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+2.0,Male,"""66.1""",169.7,1.6969999999999998,,,Yes,Not Done,5,30,Generalized,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+10.0,Male,"""59.2""",157.4,1.574,On Medication,No,Yes,Normal,2,30,Focal,Yes,No,Yes,Yes,No,No,No,No,Yes,Yes,No,No,Yes,No,No,No,Yes,No,N/A,Focal
+20.0,Male,"""60.7""",176.9,1.7690000000000001,On Medication,No,Yes,Normal,0,60,Tonic-Clonic,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+70.0,Male,"""89.3""",157.3,1.5730000000000002,On Medication,No,Yes,Abnormal,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+5.0,Male,"""50.3""",158.1,1.581,On Medication,Yes,Yes,Not Done,2,30,Tonic-Clonic,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+,Female,"""86.2""",156.3,1.5630000000000002,On Medication,No,Yes,Abnormal,5,30,Focal,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,N/A,Focal
+71.0,Female,"""58.2""",163.7,1.6369999999999998,On Medication,,Yes,Abnormal,1,120,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+,Male,"""82.4""",163.3,1.633,,No,No,Abnormal,5,30,Generalized,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+17.0,Male,"""83.8""",176.9,1.7690000000000001,On Medication,No,Yes,Abnormal,2,120,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+6.0,male ,"""69.0""",158.5,1.585,On Medication,No,Yes,Normal,5,30,Focal,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+40.0,Male,"""57.5""",171.7,1.7169999999999999,On Medication,,Yes,Abnormal,5,30,Focal,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Focal
+47.0,Female,"""60.9""",152.8,1.528,On Medication,No,No,Normal,10,30,Focal,Yes,Yes,No,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+27.0,FEMALE,"""62.0""",166.8,1.6680000000000001,Not on Medication,No,Yes,Normal,5,30,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,Yes,No,No,No,Yes,No,N/A,Generalized
+14.0,Male,"""64.7""",166.0,1.66,On Medication,No,Yes,Normal,1,90,Focal,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,Yes,No,Yes,Yes,No,N/A,Focal
+46.0,Male,"""62.1""",171.7,1.7169999999999999,Not on Medication,No,Yes,Normal,1,30,Absence,Yes,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+72.0,Male,"""60.8""",164.5,1.645,Not on Medication,No,No,Not Done,0,30,Focal,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+53.0,Female,"""71.2""",153.1,1.531,On Medication,No,Yes,Normal,3,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+80.0,Female,"""73.3""",144.7,1.4469999999999998,Not on Medication,,Yes,Abnormal,1,30,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+20.0,Female,"""60.9""",155.4,1.554,Not on Medication,No,Yes,Normal,1,120,Focal,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Focal
+31.0,Male,"""73.6""",161.2,1.6119999999999999,On Medication,No,Yes,Normal,3,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+21.0,Female,"""60.4""",184.9,1.849,Not on Medication,No,Yes,Abnormal,5,90,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+23.0,Male,"""67.4""",153.8,1.538,On Medication,Yes,No,Not Done,2,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,FEMALE,"""61.5""",164.5,1.645,Not on Medication,No,Yes,Normal,5,120,Focal,Yes,Yes,No,No,No,No,No,No,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+43.0,FEMALE,"""61.3""",145.7,1.4569999999999999,NA,No,No,Abnormal,0,30,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+,Male,,168.4,1.6840000000000002,On Medication,No,Yes,Normal,0,120,Focal,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+32.0,femle,"""93.9""",155.5,1.555,Not on Medication,Yes,Yes,Normal,1,30,Tonic-Clonic,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+35.0,Female,"""75.7""",157.2,1.5719999999999998,On Medication,No,Yes,Normal,1,90,Focal,Yes,No,Yes,No,No,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,N/A,Focal
+21.0,Other,"""56.4""",174.7,1.7469999999999999,Not on Medication,No,Yes,Abnormal,5,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+,Female,,172.1,1.7209999999999999,NA,No,No,Not Done,0,90,Generalized,No,Yes,No,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+5.0,Male,"""59.5""",153.9,1.5390000000000001,NA,No,No,Abnormal,1,30,Generalized,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+29.0,FEMALE,"""59.3""",172.4,1.724,Not on Medication,No,No,Normal,10,120,Focal,Yes,Yes,No,No,Yes,No,Yes,No,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+,Female,"""54.7""",164.1,1.641,On Medication,No,Yes,Normal,5,60,Focal,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+59.0,femle,"""83.6""",172.3,1.723,On Medication,No,Yes,Not Done,1,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+45.0,Female,"""92.7""",176.9,1.7690000000000001,On Medication,No,Yes,Normal,3,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+40.0,Male,"""45.7""",162.0,1.62,On Medication,No,Yes,Normal,1,60,Generalized,No,No,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,Yes,No,N/A,Generalized
+30.0,Female,"""52.2""",167.3,1.673,Not on Medication,,Yes,Normal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+29.0,Male,"""80.1""",168.2,1.682,Not on Medication,No,Yes,Abnormal,1,30,Focal,Yes,No,No,Yes,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+25.0,Male,"""64.0""",150.9,1.5090000000000001,Not on Medication,No,Yes,Normal,10,90,Generalized,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,Yes,No,Yes,Yes,No,N/A,Generalized
+43.0,Female,"""49.6""",180.9,1.8090000000000002,On Medication,No,Yes,Normal,1,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+36.0,Male,"""73.8""",165.1,1.651,On Medication,,Yes,Normal,10,60,Focal,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+9.0,Female,"""53.7""",162.0,1.62,On Medication,No,Yes,Normal,3,30,Focal,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+,Male,"""57.7""",166.4,1.6640000000000001,On Medication,No,Yes,Not Done,3,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+45.0,Male,"""71.0""",166.7,1.6669999999999998,On Medication,,Yes,Normal,0,120,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+66.0,Female,"""56.1""",177.5,1.775,Not on Medication,No,Yes,Not Done,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+,Male,"""66.7""",165.0,1.65,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Generalized
+4.0,Male,"""58.2""",166.6,1.666,On Medication,No,No,Normal,0,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+15.0,,"""86.1""",169.3,1.693,On Medication,,No,Abnormal,0,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+34.0,Male,"""74.4""",168.6,1.686,On Medication,No,Yes,Normal,1,30,Focal,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+,Male,"""85.7""",172.6,1.726,,No,Yes,Normal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+75.0,Male,"""74.7""",155.1,1.551,Not on Medication,No,Yes,Abnormal,0,60,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,N/A,Generalized
+,Male,"""52.6""",175.1,1.751,Not on Medication,No,Yes,Normal,2,60,Generalized,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+5.0,Female,"""54.5""",169.3,1.693,Not on Medication,No,Yes,Normal,0,90,Focal,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+14.0,Male,"""81.4""",150.3,1.5030000000000001,On Medication,No,Yes,Normal,5,30,Generalized,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,N/A,Generalized
+45.0,Male,"""72.1""",137.8,1.3780000000000001,On Medication,,Yes,Normal,0,30,Generalized,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+41.0,Female,"""41.9""",165.9,1.659,On Medication,No,Yes,Not Done,1,60,Focal,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,Yes,No,No,N/A,Focal
+56.0,Female,"""73.3""",184.9,1.849,On Medication,No,No,Abnormal,2,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,No,Yes,No,N/A,Generalized
+78.0,Female,"""86.8""",183.8,1.838,Not on Medication,,Yes,Abnormal,0,60,Tonic-Clonic,No,No,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""84.1""",174.2,1.742,On Medication,Yes,Yes,Abnormal,0,90,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,Yes,N/A,Generalized
+999.0,,"""57.8""",170.2,1.702,On Medication,,Yes,Not Done,2,30,Generalized,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+,Male,"""65.6""",173.9,1.739,On Medication,Yes,Yes,Not Done,1,30,Focal,No,No,Yes,No,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+74.0,,"""65.9""",168.5,1.685,Not on Medication,No,Yes,Normal,1,30,Focal,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+33.0,Female,"""72.7""",175.7,1.757,Not on Medication,No,No,Abnormal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+,Female,"""78.3""",179.0,1.79,,No,Yes,Normal,1,120,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,N/A,Generalized
+56.0,Male,"""44.5""",182.6,1.8259999999999998,On Medication,No,Yes,Normal,2,120,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,No,No,No,No,Yes,No,N/A,Generalized
+67.0,Female,"""55.6""",163.0,1.63,On Medication,,Yes,Abnormal,1,120,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,N/A,Generalized
+69.0,Female,"""50.0""",146.0,1.46,Not on Medication,,Yes,Normal,3,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+26.0,Male,"""69.4""",152.9,1.5290000000000001,On Medication,No,Yes,Normal,2,30,Focal,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+47.0,male ,"""71.3""",145.6,1.456,On Medication,No,No,Normal,0,30,Tonic-Clonic,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,N/A,Generalized
+56.0,,,176.1,1.761,On Medication,,Yes,Normal,0,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+43.0,Female,"""49.4""",156.3,1.5630000000000002,On Medication,No,No,Normal,0,60,Focal,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+,FEMALE,,167.8,1.6780000000000002,On Medication,No,No,Normal,10,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+39.0,femle,"""54.7""",182.9,1.829,Not on Medication,No,Yes,Normal,5,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+65.0,Male,"""66.4""",172.5,1.725,Not on Medication,No,Yes,Not Done,0,30,Focal,Yes,No,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+42.0,Male,"""58.5""",150.2,1.5019999999999998,,No,Yes,Normal,1,30,Focal,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+52.0,Male,"""36.6""",163.4,1.6340000000000001,Not on Medication,No,Yes,Normal,2,60,Focal,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+71.0,Female,"""77.8""",162.2,1.6219999999999999,On Medication,No,No,Normal,3,60,Tonic-Clonic,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+17.0,,"""67.2""",155.4,1.554,On Medication,No,Yes,Abnormal,1,30,Focal,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+54.0,Male,"""64.2""",179.7,1.797,On Medication,No,No,Normal,2,90,Absence,Yes,No,No,No,No,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+49.0,FEMALE,"""72.2""",168.4,1.6840000000000002,Not on Medication,No,Yes,Normal,1,30,Focal,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+23.0,Male,"""63.9""",168.4,1.6840000000000002,On Medication,No,No,Normal,2,120,Focal,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+,Male,"""68.7""",154.3,1.5430000000000001,Not on Medication,Yes,Yes,Normal,5,90,Generalized,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,Yes,No,No,No,Yes,No,N/A,Generalized
+52.0,Male,"""81.7""",172.6,1.726,On Medication,No,Yes,Abnormal,5,120,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+71.0,,"""76.4""",174.2,1.742,Not on Medication,No,Yes,Abnormal,1,30,Absence,No,Yes,No,No,No,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,N/A,Focal
+1.0,Male,"""79.1""",161.4,1.614,On Medication,No,Yes,Not Done,1,60,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,Yes,No,Yes,N/A,Generalized
+39.0,Female,"""51.9""",151.9,1.5190000000000001,On Medication,No,No,Normal,2,90,Generalized,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,N/A,Generalized
+37.0,Female,"""88.4""",154.6,1.546,On Medication,No,Yes,Normal,3,90,Tonic-Clonic,Yes,No,No,Yes,No,No,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+,Female,,159.6,1.5959999999999999,Not on Medication,,Yes,Normal,10,60,Generalized,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+56.0,Male,,176.6,1.766,NA,No,Yes,Abnormal,1,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+,Male,"""74.8""",183.1,1.831,On Medication,No,Yes,Abnormal,5,60,Focal,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,Yes,Yes,No,No,Yes,No,N/A,Focal
+60.0,Male,"""84.3""",193.5,1.935,On Medication,Yes,No,Normal,1,30,Generalized,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+57.0,Male,"""71.4""",169.4,1.694,,No,Yes,Normal,5,30,Tonic-Clonic,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+57.0,Female,"""86.2""",175.2,1.7519999999999998,On Medication,No,Yes,Normal,3,90,Focal,Yes,No,No,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,N/A,Focal
+28.0,Male,"""53.5""",157.7,1.577,On Medication,No,Yes,Normal,2,60,Focal,No,No,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,N/A,Focal
+,Other,"""54.2""",143.2,1.432,On Medication,No,Yes,Normal,1,30,Generalized,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+22.0,,"""54.6""",163.9,1.639,Not on Medication,No,Yes,Normal,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+11.0,Male,"""85.0""",156.1,1.561,On Medication,No,No,Normal,1,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+66.0,Male,"""67.8""",161.3,1.6130000000000002,On Medication,No,Yes,Normal,5,30,Focal,Yes,No,Yes,No,No,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+80.0,Female,"""64.7""",150.3,1.5030000000000001,On Medication,No,Yes,Normal,2,30,Focal,No,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+43.0,Male,"""73.8""",169.4,1.694,On Medication,No,Yes,Normal,0,120,Focal,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+12.0,FEMALE,"""56.1""",164.8,1.6480000000000001,On Medication,No,No,Abnormal,2,60,Focal,Yes,No,Yes,Yes,No,No,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,N/A,Focal
+31.0,Female,"""92.9""",166.2,1.662,On Medication,No,Yes,Not Done,1,30,Focal,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+40.0,,"""55.5""",149.3,1.493,On Medication,No,Yes,Abnormal,1,30,Focal,No,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+29.0,Male,"""47.6""",166.3,1.663,On Medication,,Yes,Abnormal,1,90,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+26.0,Female,"""48.8""",170.6,1.706,On Medication,No,No,Abnormal,1,60,Focal,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+19.0,Female,"""61.0""",157.7,1.577,On Medication,,Yes,Abnormal,1,30,Tonic-Clonic,No,Yes,No,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+4.0,Other,"""53.9""",158.7,1.587,NA,No,No,Normal,1,120,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+6.0,Male,"""82.2""",164.4,1.6440000000000001,,No,No,Normal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,No,No,No,Yes,Yes,N/A,Generalized
+999.0,,"""77.6""",159.6,1.5959999999999999,On Medication,No,Yes,Normal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+61.0,Male,"""56.4""",182.6,1.8259999999999998,On Medication,No,Yes,Normal,10,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+79.0,Female,"""70.6""",157.7,1.577,On Medication,Yes,Yes,Abnormal,2,30,Focal,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+59.0,Male,,182.3,1.8230000000000002,On Medication,No,Yes,Normal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+54.0,Other,"""63.8""",158.9,1.589,,No,Yes,Abnormal,1,60,Focal,Yes,No,No,Yes,No,No,No,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+50.0,Female,"""83.5""",169.4,1.694,On Medication,No,Yes,Normal,1,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,No,Yes,N/A,Generalized
+64.0,Male,"""62.1""",161.9,1.619,On Medication,No,Yes,Not Done,1,30,Generalized,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,Yes,No,N/A,Generalized
+,Male,"""55.2""",186.2,1.8619999999999999,NA,No,Yes,Abnormal,5,90,Focal,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+,Male,"""85.8""",184.5,1.845,On Medication,No,Yes,Not Done,5,30,Focal,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+19.0,Female,,158.5,1.585,Not on Medication,No,Yes,Abnormal,1,60,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+55.0,Female,,164.1,1.641,On Medication,No,Yes,Normal,3,30,Focal,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+29.0,Female,"""69.0""",177.1,1.771,On Medication,No,Yes,Abnormal,1,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,Female,,169.2,1.692,On Medication,Yes,Yes,Not Done,2,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,N/A,Generalized
+60.0,Male,"""42.8""",168.5,1.685,On Medication,Yes,Yes,Normal,5,30,Focal,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+72.0,Male,,165.7,1.6569999999999998,On Medication,No,Yes,Normal,1,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+32.0,Female,"""88.4""",171.6,1.716,On Medication,Yes,Yes,Normal,1,60,Absence,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,No,N/A,Focal
+16.0,Male,"""58.0""",176.3,1.7630000000000001,On Medication,No,Yes,Normal,1,30,Focal,No,No,Yes,No,No,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+59.0,male ,"""44.2""",164.9,1.649,,No,Yes,Normal,5,60,Focal,No,No,No,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+,Female,"""62.9""",171.1,1.7109999999999999,On Medication,No,Yes,Abnormal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+77.0,Female,"""61.2""",181.2,1.8119999999999998,,No,Yes,Normal,3,30,Generalized,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+41.0,Male,"""56.7""",166.5,1.665,On Medication,No,Yes,Abnormal,0,30,Generalized,No,No,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No,Yes,No,No,Yes,No,N/A,Focal
+57.0,Female,"""78.0""",179.7,1.797,On Medication,No,Yes,Abnormal,0,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No,No,N/A,Generalized
+,Male,"""76.6""",162.8,1.6280000000000001,Not on Medication,No,Yes,Normal,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+55.0,Male,"""48.2""",173.3,1.733,On Medication,No,Yes,Abnormal,0,30,Focal,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Focal
+58.0,male ,"""75.5""",166.2,1.662,On Medication,No,Yes,Normal,5,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+21.0,Female,"""59.7""",173.4,1.734,On Medication,Yes,Yes,Normal,1,30,Focal,Yes,No,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+61.0,Male,"""75.5""",168.2,1.682,On Medication,,Yes,Normal,0,120,Generalized,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+58.0,Male,"""65.1""",164.9,1.649,On Medication,No,Yes,Normal,5,60,Generalized,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+34.0,Male,"""73.9""",172.0,1.72,On Medication,No,Yes,Normal,1,90,Generalized,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+32.0,Female,"""70.8""",186.9,1.869,On Medication,,No,Normal,2,90,Generalized,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,N/A,Generalized
+36.0,Male,"""49.1""",148.9,1.489,Not on Medication,No,Yes,Normal,3,60,Focal,No,No,Yes,No,No,No,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+31.0,Male,"""59.7""",165.3,1.653,Not on Medication,No,No,Abnormal,5,120,Focal,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+57.0,Male,"""82.9""",162.2,1.6219999999999999,On Medication,No,Yes,Abnormal,1,60,Focal,Yes,Yes,No,No,No,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+10.0,Male,"""67.8""",171.2,1.712,Not on Medication,No,No,Not Done,0,120,Focal,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+31.0,Female,"""63.1""",161.4,1.614,On Medication,Yes,Yes,Abnormal,5,60,Generalized,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+35.0,Male,"""71.9""",154.0,1.54,On Medication,No,Yes,Normal,0,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+41.0,Female,"""64.1""",166.8,1.6680000000000001,On Medication,No,Yes,Normal,2,30,Focal,Yes,No,Yes,No,No,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+,Female,"""63.8""",164.8,1.6480000000000001,On Medication,No,Yes,Normal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,Yes,No,No,Yes,N/A,Generalized
+18.0,male ,,173.3,1.733,,No,Yes,Abnormal,0,30,Focal,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,No,Yes,Yes,No,Yes,No,No,N/A,Focal
+20.0,Female,"""62.2""",173.3,1.733,Not on Medication,No,Yes,Normal,3,30,Generalized,No,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+50.0,male ,"""83.4""",147.5,1.475,On Medication,No,Yes,Not Done,2,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+20.0,Male,"""60.4""",153.5,1.535,On Medication,No,Yes,Abnormal,10,30,Focal,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+9.0,Male,"""45.0""",149.9,1.499,NA,No,Yes,Abnormal,2,120,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,N/A,Generalized
+54.0,Male,"""59.9""",163.7,1.6369999999999998,Not on Medication,No,Yes,Normal,0,60,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+70.0,Male,"""88.7""",170.1,1.7009999999999998,On Medication,No,No,Not Done,0,30,Tonic-Clonic,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,No,N/A,Generalized
+54.0,Female,"""66.7""",151.9,1.5190000000000001,,No,Yes,Abnormal,1,60,Focal,Yes,No,No,No,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+8.0,Female,"""57.0""",166.0,1.66,Not on Medication,No,Yes,Abnormal,3,90,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+27.0,Male,"""85.1""",165.9,1.659,On Medication,No,Yes,Abnormal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+,Female,"""100.0""",169.0,1.69,On Medication,No,Yes,Not Done,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+75.0,Male,"""34.2""",157.8,1.578,On Medication,No,Yes,Normal,1,60,Focal,Yes,No,No,Yes,No,No,Yes,No,No,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+,femle,"""42.4""",174.9,1.749,On Medication,Yes,Yes,Normal,1,30,Absence,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+,FEMALE,"""73.8""",161.7,1.617,Not on Medication,Yes,Yes,Normal,3,60,Focal,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+62.0,Male,,159.6,1.5959999999999999,NA,No,Yes,Normal,1,60,Generalized,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+50.0,Female,"""73.3""",151.8,1.518,On Medication,No,Yes,Abnormal,3,60,Tonic-Clonic,No,Yes,No,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+54.0,Female,"""71.4""",146.9,1.469,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+69.0,Other,"""74.0""",156.4,1.564,On Medication,No,Yes,Normal,1,30,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+78.0,Male,"""74.1""",170.3,1.703,Not on Medication,No,Yes,Abnormal,3,30,Focal,Yes,Yes,Yes,No,No,No,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+29.0,Male,"""71.6""",139.4,1.3940000000000001,On Medication,No,Yes,Normal,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+63.0,male ,"""74.4""",148.7,1.4869999999999999,On Medication,No,Yes,Normal,2,30,Focal,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+35.0,Female,"""47.3""",171.3,1.713,On Medication,,Yes,Abnormal,3,30,Generalized,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+63.0,Male,"""70.7""",163.0,1.63,Not on Medication,No,Yes,Abnormal,5,30,Generalized,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,No,N/A,Generalized
+44.0,,"""71.6""",166.7,1.6669999999999998,On Medication,No,Yes,Abnormal,5,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+22.0,Female,"""51.1""",166.9,1.669,On Medication,,Yes,Normal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+60.0,Female,"""82.6""",152.2,1.5219999999999998,On Medication,No,Yes,Abnormal,1,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+17.0,Female,,168.2,1.682,NA,No,Yes,Normal,1,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+80.0,,"""20.7""",159.8,1.598,Not on Medication,No,Yes,Abnormal,0,60,Focal,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+69.0,Female,"""79.9""",172.4,1.724,On Medication,No,No,Abnormal,0,30,Tonic-Clonic,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+4.0,Male,"""45.6""",153.3,1.5330000000000001,On Medication,,Yes,Abnormal,2,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+51.0,male ,"""58.8""",163.7,1.6369999999999998,Not on Medication,No,Yes,Abnormal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+,Female,"""52.1""",159.1,1.591,Not on Medication,,Yes,Normal,0,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,Yes,No,No,No,N/A,Generalized
+73.0,Female,,157.6,1.5759999999999998,Not on Medication,,Yes,Abnormal,0,60,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+4.0,Female,"""55.0""",159.4,1.594,On Medication,No,Yes,Not Done,1,120,Generalized,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,N/A,Generalized
+55.0,,"""69.3""",145.2,1.452,Not on Medication,No,No,Abnormal,1,30,Focal,Yes,No,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Focal
+18.0,Female,"""62.3""",162.5,1.625,On Medication,No,Yes,Normal,0,30,Generalized,No,Yes,No,No,Yes,No,No,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+60.0,Female,"""36.6""",178.5,1.785,On Medication,No,No,Abnormal,1,120,Focal,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+,,"""56.5""",166.8,1.6680000000000001,On Medication,No,Yes,Normal,2,60,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+7.0,Female,"""72.3""",175.7,1.757,On Medication,No,Yes,Not Done,3,90,Focal,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+42.0,Female,"""32.4""",155.4,1.554,On Medication,No,Yes,Not Done,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+28.0,male ,"""40.3""",166.3,1.663,On Medication,No,Yes,Normal,2,120,Tonic-Clonic,No,No,No,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+59.0,Male,"""51.0""",175.9,1.7590000000000001,On Medication,No,Yes,Normal,1,90,Absence,Yes,No,No,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+42.0,Female,"""61.6""",169.3,1.693,,No,Yes,Abnormal,0,120,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+49.0,Female,"""54.8""",161.9,1.619,On Medication,No,Yes,Abnormal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+54.0,femle,"""33.2""",156.8,1.568,On Medication,No,Yes,Not Done,1,60,Focal,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+33.0,Female,"""57.8""",158.8,1.588,On Medication,No,Yes,Abnormal,1,60,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+11.0,Female,"""51.3""",155.8,1.558,Not on Medication,No,Yes,Abnormal,1,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+,Female,"""91.2""",174.6,1.746,On Medication,,Yes,Abnormal,0,120,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+70.0,Male,"""84.8""",148.9,1.489,On Medication,No,Yes,Normal,1,30,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+7.0,Male,"""82.6""",160.2,1.6019999999999999,,Yes,Yes,Abnormal,0,60,Generalized,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+45.0,Male,"""98.1""",166.3,1.663,On Medication,No,Yes,Abnormal,3,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+29.0,Male,"""61.9""",159.7,1.597,On Medication,No,Yes,Normal,1,90,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+6.0,Male,"""82.6""",154.5,1.545,NA,,Yes,Normal,3,90,Focal,Yes,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+4.0,Male,"""65.8""",172.6,1.726,Not on Medication,No,Yes,Abnormal,2,60,Focal,Yes,No,No,No,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+32.0,Female,"""59.9""",188.0,1.88,Not on Medication,No,Yes,Normal,2,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+3.0,Female,"""21.0""",177.8,1.778,On Medication,No,Yes,Normal,1,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,Yes,No,No,Yes,No,No,N/A,Generalized
+20.0,Male,"""54.0""",156.0,1.56,On Medication,,Yes,Abnormal,3,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+31.0,FEMALE,"""69.7""",173.1,1.7309999999999999,On Medication,No,Yes,Abnormal,5,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,Yes,No,No,N/A,Generalized
+61.0,Male,"""67.5""",175.0,1.75,On Medication,No,Yes,Normal,3,30,Absence,No,No,Yes,No,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+15.0,Male,,154.9,1.5490000000000002,On Medication,No,Yes,Normal,3,90,Tonic-Clonic,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+60.0,,"""58.6""",177.0,1.77,Not on Medication,No,Yes,Normal,1,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,Yes,No,No,Yes,No,N/A,Generalized
+33.0,Female,"""78.7""",168.9,1.689,On Medication,No,Yes,Normal,1,90,Generalized,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+48.0,Male,"""50.2""",162.9,1.629,On Medication,No,Yes,Not Done,2,120,Focal,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+22.0,Male,"""40.4""",148.5,1.485,On Medication,No,Yes,Not Done,2,90,Generalized,No,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+78.0,Other,"""65.2""",188.6,1.886,On Medication,No,Yes,Normal,0,120,Focal,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+21.0,Female,"""71.8""",167.7,1.6769999999999998,On Medication,No,Yes,Not Done,10,120,Generalized,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+40.0,,"""46.0""",166.6,1.666,On Medication,No,No,Normal,2,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+14.0,Male,"""10.5""",185.9,1.859,On Medication,No,Yes,Not Done,5,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+4.0,Female,"""90.3""",177.3,1.7730000000000001,On Medication,No,Yes,Not Done,0,60,Focal,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+74.0,Female,"""56.7""",191.7,1.9169999999999998,Not on Medication,,No,Normal,0,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+49.0,Male,"""54.1""",175.5,1.755,On Medication,No,Yes,Abnormal,0,120,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+51.0,Female,"""75.1""",172.2,1.722,On Medication,,Yes,Abnormal,1,60,Absence,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+,Male,"""61.6""",164.8,1.6480000000000001,On Medication,No,Yes,Normal,2,90,Focal,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""53.5""",155.7,1.557,Not on Medication,,Yes,Not Done,5,60,Focal,Yes,No,Yes,No,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+32.0,Male,,176.5,1.765,Not on Medication,Yes,Yes,Abnormal,0,120,Generalized,No,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+14.0,Male,"""71.7""",152.6,1.526,,No,Yes,Normal,2,30,Focal,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+39.0,Female,"""87.6""",162.5,1.625,On Medication,No,Yes,Abnormal,3,120,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Generalized
+,Female,"""51.8""",163.1,1.631,Not on Medication,No,No,Abnormal,1,60,Generalized,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+73.0,Female,"""63.7""",175.9,1.7590000000000001,Not on Medication,Yes,No,Not Done,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+45.0,Male,"""67.9""",150.6,1.506,On Medication,No,Yes,Normal,1,60,Focal,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+55.0,Male,"""34.5""",167.1,1.671,On Medication,,No,Abnormal,0,60,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,No,No,N/A,Focal
+48.0,Male,,178.0,1.78,On Medication,No,Yes,Not Done,1,90,Focal,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+9.0,femle,"""65.6""",152.6,1.526,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+44.0,Female,"""52.0""",174.2,1.742,On Medication,No,Yes,Abnormal,5,90,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+2.0,Female,"""62.4""",165.9,1.659,On Medication,No,Yes,Normal,2,90,Absence,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+63.0,Male,"""63.8""",174.9,1.749,Not on Medication,No,Yes,Normal,1,120,Generalized,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+56.0,male ,"""42.9""",169.4,1.694,Not on Medication,Yes,Yes,Abnormal,5,30,Generalized,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+47.0,Female,"""62.9""",172.9,1.729,On Medication,No,Yes,Normal,1,90,Focal,Yes,No,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Focal
+59.0,Female,"""55.7""",180.7,1.807,On Medication,No,Yes,Abnormal,0,90,Focal,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""68.1""",165.9,1.659,Not on Medication,No,Yes,Abnormal,1,30,Focal,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+56.0,femle,"""80.4""",164.8,1.6480000000000001,On Medication,Yes,Yes,Abnormal,5,60,Generalized,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes,No,N/A,Generalized
+,Male,"""50.5""",159.3,1.5930000000000002,Not on Medication,No,Yes,Normal,2,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,Yes,No,No,Yes,No,N/A,Generalized
+67.0,Male,"""75.0""",176.0,1.76,On Medication,No,Yes,Abnormal,10,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+,Female,"""57.4""",173.3,1.733,On Medication,No,Yes,Abnormal,1,90,Tonic-Clonic,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+69.0,Male,"""72.3""",157.0,1.57,On Medication,No,Yes,Normal,1,90,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+60.0,Male,"""45.5""",156.5,1.565,On Medication,No,Yes,Not Done,0,90,Tonic-Clonic,Yes,No,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+56.0,Female,"""38.5""",170.8,1.7080000000000002,On Medication,No,Yes,Normal,5,30,Focal,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+76.0,Female,"""54.9""",181.7,1.817,On Medication,No,Yes,Normal,3,60,Focal,Yes,No,No,Yes,No,No,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+35.0,Female,"""77.7""",159.8,1.598,On Medication,Yes,Yes,Abnormal,5,90,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+42.0,Male,"""72.4""",162.0,1.62,On Medication,No,Yes,Normal,1,90,Focal,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,Yes,No,No,No,No,No,Yes,No,N/A,Focal
+32.0,,"""59.7""",164.3,1.643,On Medication,No,Yes,Normal,0,30,Focal,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+12.0,Female,"""62.2""",166.6,1.666,Not on Medication,No,Yes,Normal,1,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,N/A,Generalized
+36.0,Male,"""66.2""",159.2,1.5919999999999999,On Medication,No,Yes,Abnormal,2,60,Focal,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+32.0,Male,"""71.9""",175.5,1.755,On Medication,No,Yes,Normal,5,60,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+60.0,Male,"""64.0""",167.1,1.671,Not on Medication,,Yes,Normal,2,60,Generalized,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+999.0,Male,"""63.4""",175.3,1.7530000000000001,On Medication,No,Yes,Normal,0,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+79.0,,"""50.8""",180.0,1.8,On Medication,No,No,Abnormal,1,60,Tonic-Clonic,No,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,N/A,Generalized
+49.0,Female,"""70.5""",170.4,1.704,On Medication,No,Yes,Normal,0,30,Focal,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+44.0,Female,"""46.2""",165.2,1.652,On Medication,,Yes,Not Done,3,60,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+42.0,male ,"""56.5""",171.3,1.713,On Medication,No,Yes,Not Done,2,30,Generalized,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+24.0,Male,"""72.3""",163.0,1.63,On Medication,No,No,Normal,5,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Generalized
+63.0,Male,,169.3,1.693,Not on Medication,No,Yes,Abnormal,2,90,Focal,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes,Yes,No,N/A,Focal
+28.0,FEMALE,,176.4,1.764,On Medication,Yes,Yes,Abnormal,2,30,Generalized,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+34.0,femle,"""94.5""",170.5,1.705,On Medication,No,Yes,Normal,3,60,Generalized,No,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,N/A,Generalized
+44.0,Male,,150.4,1.504,,No,Yes,Abnormal,0,60,Tonic-Clonic,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+36.0,Other,"""56.0""",178.8,1.788,Not on Medication,,No,Abnormal,3,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Generalized
+,Male,"""64.2""",164.1,1.641,On Medication,No,Yes,Normal,10,90,Focal,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,N/A,Focal
+36.0,Female,"""63.2""",158.5,1.585,On Medication,,Yes,Normal,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+72.0,Male,"""64.5""",162.2,1.6219999999999999,On Medication,No,Yes,Abnormal,2,60,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+25.0,,"""80.8""",156.7,1.567,Not on Medication,No,Yes,Abnormal,3,90,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+31.0,femle,"""98.2""",176.3,1.7630000000000001,On Medication,No,Yes,Normal,0,120,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+,Female,"""65.8""",164.3,1.643,On Medication,No,Yes,Normal,0,90,Tonic-Clonic,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+63.0,FEMALE,"""65.2""",186.2,1.8619999999999999,On Medication,No,Yes,Abnormal,3,120,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,N/A,Generalized
+72.0,Female,"""47.1""",152.1,1.521,On Medication,No,Yes,Normal,2,60,Generalized,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,Yes,N/A,Generalized
+,Male,"""75.6""",156.8,1.568,On Medication,No,Yes,Abnormal,0,60,Tonic-Clonic,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+61.0,Male,"""86.6""",167.1,1.671,On Medication,No,No,Not Done,1,30,Focal,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal
+63.0,Female,"""78.5""",162.1,1.621,On Medication,Yes,Yes,Abnormal,3,60,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+3.0,Female,"""81.2""",177.4,1.774,On Medication,Yes,Yes,Not Done,0,120,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+12.0,Male,"""67.0""",175.9,1.7590000000000001,On Medication,No,Yes,Abnormal,1,60,Tonic-Clonic,No,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+32.0,Female,"""68.6""",159.1,1.591,On Medication,No,Yes,Normal,3,30,Absence,Yes,No,No,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+,Female,"""67.2""",161.8,1.618,Not on Medication,No,No,Abnormal,0,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+75.0,Female,"""59.9""",145.9,1.459,Not on Medication,No,Yes,Abnormal,1,30,Focal,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Focal
+48.0,Male,"""83.0""",152.2,1.5219999999999998,On Medication,Yes,Yes,Normal,0,30,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+61.0,Male,"""69.6""",165.6,1.656,Not on Medication,No,Yes,Not Done,1,30,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+71.0,FEMALE,"""76.0""",159.9,1.599,Not on Medication,No,No,Normal,0,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,No,N/A,Generalized
+68.0,Female,"""56.8""",163.2,1.632,On Medication,No,No,Abnormal,10,60,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+45.0,Male,"""41.9""",173.9,1.739,On Medication,No,No,Abnormal,10,60,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+55.0,Male,"""102.3""",176.9,1.7690000000000001,Not on Medication,No,Yes,Not Done,5,60,Generalized,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+71.0,Male,"""81.7""",159.1,1.591,On Medication,,Yes,Normal,3,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No,N/A,Generalized
+43.0,Male,"""51.7""",164.8,1.6480000000000001,On Medication,No,Yes,Abnormal,2,60,Generalized,No,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes,No,No,No,No,Yes,No,No,N/A,Generalized
+46.0,Female,"""86.9""",162.7,1.6269999999999998,Not on Medication,No,Yes,Not Done,0,30,Generalized,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+999.0,male ,,160.7,1.607,On Medication,No,Yes,Not Done,2,90,Focal,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""77.7""",164.4,1.6440000000000001,,No,Yes,Abnormal,0,90,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+30.0,Male,"""49.6""",169.8,1.6980000000000002,On Medication,No,Yes,Abnormal,0,120,Focal,No,No,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+25.0,Male,"""48.1""",162.0,1.62,On Medication,,No,Normal,5,60,Focal,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+41.0,Male,"""53.1""",168.3,1.683,On Medication,No,Yes,Normal,2,60,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+16.0,FEMALE,,177.7,1.777,Not on Medication,,Yes,Abnormal,5,120,Generalized,No,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+69.0,Female,"""66.8""",160.2,1.6019999999999999,On Medication,Yes,Yes,Normal,2,60,Generalized,No,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+28.0,Female,"""60.6""",174.1,1.7409999999999999,On Medication,No,Yes,Not Done,5,120,Focal,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+36.0,Male,"""65.9""",167.4,1.6740000000000002,On Medication,Yes,Yes,Abnormal,0,90,Focal,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No,No,Yes,No,N/A,Focal
+76.0,Male,"""88.2""",179.9,1.7990000000000002,NA,No,No,Normal,5,60,Focal,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+,Female,"""72.0""",179.2,1.7919999999999998,,No,Yes,Abnormal,10,30,Focal,No,No,Yes,No,No,No,No,Yes,No,No,No,No,Yes,No,No,No,No,No,N/A,Focal
+13.0,Female,"""61.5""",150.2,1.5019999999999998,Not on Medication,,Yes,Abnormal,3,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,N/A,Generalized
+25.0,Male,"""42.2""",161.4,1.614,Not on Medication,No,Yes,Abnormal,0,90,Focal,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+,male ,"""73.6""",173.1,1.7309999999999999,On Medication,No,Yes,Normal,1,90,Tonic-Clonic,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+,Male,"""98.7""",165.7,1.6569999999999998,On Medication,,Yes,Normal,1,30,Generalized,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Focal
+47.0,male ,"""59.8""",166.9,1.669,On Medication,No,Yes,Abnormal,5,30,Generalized,Yes,No,No,Yes,No,No,Yes,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+,,"""58.0""",149.3,1.493,Not on Medication,No,Yes,Not Done,0,120,Generalized,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,Male,"""78.3""",166.1,1.661,Not on Medication,Yes,Yes,Normal,2,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,No,N/A,Generalized
+2.0,Male,"""70.7""",173.2,1.732,On Medication,No,Yes,Not Done,3,90,Focal,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+7.0,Female,"""67.3""",184.7,1.847,Not on Medication,No,Yes,Normal,3,30,Focal,Yes,Yes,No,No,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+71.0,Female,"""62.6""",157.8,1.578,On Medication,No,Yes,Not Done,0,30,Focal,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+38.0,Male,"""60.6""",167.3,1.673,On Medication,,Yes,Abnormal,1,60,Focal,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+17.0,male ,"""47.2""",169.7,1.6969999999999998,NA,No,Yes,Abnormal,2,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,N/A,Generalized
+63.0,FEMALE,,170.6,1.706,On Medication,No,Yes,Not Done,10,60,Generalized,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+2.0,Female,"""52.9""",169.2,1.692,On Medication,No,Yes,Normal,1,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+74.0,Female,"""82.7""",146.2,1.462,On Medication,No,Yes,Normal,1,90,Focal,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+61.0,,"""68.2""",175.5,1.755,On Medication,No,No,Abnormal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+62.0,Male,"""77.6""",172.2,1.722,Not on Medication,,Yes,Normal,2,90,Focal,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+44.0,Male,"""46.1""",168.6,1.686,On Medication,No,Yes,Abnormal,10,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,N/A,Generalized
+24.0,Male,"""70.8""",156.2,1.5619999999999998,Not on Medication,Yes,No,Abnormal,0,60,Focal,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+7.0,Female,"""63.6""",154.5,1.545,Not on Medication,No,Yes,Normal,0,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,Yes,N/A,Generalized
+33.0,Male,"""81.6""",178.1,1.781,,No,Yes,Abnormal,1,30,Focal,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+62.0,,"""57.1""",169.4,1.694,On Medication,,No,Normal,0,90,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,Yes,Yes,No,No,N/A,Generalized
+9.0,Male,"""75.1""",135.2,1.3519999999999999,On Medication,,Yes,Not Done,5,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,Yes,No,No,No,No,Yes,N/A,Generalized
+63.0,femle,"""78.7""",170.7,1.7069999999999999,On Medication,No,Yes,Not Done,0,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No,N/A,Generalized
+10.0,Female,"""49.9""",155.3,1.5530000000000002,On Medication,,Yes,Abnormal,1,90,Focal,Yes,No,Yes,No,No,No,Yes,No,No,No,No,Yes,Yes,No,No,No,No,Yes,N/A,Focal
+74.0,Male,"""42.8""",164.9,1.649,,No,Yes,Normal,1,60,Focal,Yes,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,Yes,N/A,Focal
+7.0,Female,"""70.7""",173.2,1.732,On Medication,No,Yes,Normal,0,30,Tonic-Clonic,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+20.0,Male,"""64.3""",164.4,1.6440000000000001,On Medication,No,Yes,Normal,0,60,Generalized,Yes,No,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+73.0,Female,"""96.9""",157.6,1.5759999999999998,NA,No,Yes,Normal,1,30,Focal,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+39.0,Female,"""56.0""",151.8,1.518,Not on Medication,No,Yes,Normal,2,60,Focal,Yes,No,No,No,No,No,No,Yes,No,No,No,No,No,No,Yes,No,No,No,N/A,Focal
+16.0,Female,"""38.0""",165.7,1.6569999999999998,On Medication,No,Yes,Not Done,1,30,Absence,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+72.0,femle,"""48.7""",159.3,1.5930000000000002,On Medication,No,Yes,Normal,3,90,Focal,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+,Male,"""87.5""",161.9,1.619,On Medication,No,Yes,Normal,1,60,Focal,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+78.0,,"""72.6""",171.1,1.7109999999999999,,No,Yes,Abnormal,3,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+77.0,Male,"""77.8""",178.3,1.7830000000000001,On Medication,No,Yes,Normal,2,60,Generalized,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+80.0,Female,"""82.4""",160.4,1.604,,No,Yes,Not Done,0,30,Generalized,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+67.0,Female,"""86.9""",167.7,1.6769999999999998,On Medication,No,Yes,Abnormal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,No,No,N/A,Generalized
+49.0,Female,"""77.2""",159.3,1.5930000000000002,On Medication,No,Yes,Normal,2,30,Focal,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Focal
+,Male,,153.1,1.531,On Medication,No,Yes,Abnormal,0,30,Generalized,Yes,No,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,Yes,No,No,No,No,N/A,Generalized
+39.0,male ,,167.3,1.673,On Medication,No,Yes,Normal,0,30,Generalized,No,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+55.0,Male,"""84.9""",179.8,1.798,On Medication,No,Yes,Abnormal,0,30,Focal,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+,Male,,155.9,1.5590000000000002,On Medication,No,No,Not Done,3,30,Focal,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+73.0,Female,,176.3,1.7630000000000001,On Medication,No,Yes,Abnormal,2,60,Focal,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Focal
+8.0,male ,"""71.7""",163.9,1.639,Not on Medication,No,Yes,Abnormal,3,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,No,No,No,No,No,No,Yes,No,N/A,Generalized
+79.0,Male,"""94.3""",152.6,1.526,Not on Medication,No,Yes,Normal,2,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+,Male,"""57.7""",169.3,1.693,On Medication,No,Yes,Not Done,0,60,Generalized,No,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,Male,"""69.0""",158.2,1.5819999999999999,On Medication,No,Yes,Normal,0,90,Generalized,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+28.0,Female,,155.2,1.5519999999999998,On Medication,No,Yes,Abnormal,3,90,Generalized,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,N/A,Generalized
+34.0,Female,"""74.0""",181.5,1.815,On Medication,Yes,Yes,Not Done,10,120,Focal,Yes,No,No,Yes,No,No,No,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+11.0,male ,"""72.4""",170.2,1.702,Not on Medication,No,Yes,Normal,1,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+21.0,Female,"""47.0""",163.2,1.632,On Medication,No,Yes,Normal,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,No,No,N/A,Generalized
+31.0,Male,"""83.0""",174.8,1.7480000000000002,On Medication,No,Yes,Not Done,3,30,Focal,Yes,No,No,No,No,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+23.0,Male,"""58.9""",171.1,1.7109999999999999,Not on Medication,No,Yes,Abnormal,0,90,Generalized,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+71.0,Male,"""63.7""",150.0,1.5,Not on Medication,No,Yes,Normal,0,120,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Generalized
+,,"""47.0""",144.2,1.442,On Medication,No,No,Normal,2,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Generalized
+1.0,Male,"""60.3""",192.8,1.9280000000000002,NA,No,Yes,Abnormal,2,60,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+53.0,,"""75.9""",163.5,1.635,,,Yes,Normal,2,30,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Generalized
+58.0,Male,"""69.9""",165.6,1.656,On Medication,No,Yes,Abnormal,2,30,Focal,Yes,No,No,No,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+77.0,Female,"""72.8""",169.1,1.6909999999999998,On Medication,,Yes,Abnormal,10,90,Generalized,Yes,Yes,No,Yes,No,No,No,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+61.0,Male,"""83.1""",160.4,1.604,NA,Yes,No,Not Done,0,60,Focal,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""81.0""",174.1,1.7409999999999999,On Medication,No,Yes,Abnormal,1,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+30.0,Female,"""68.4""",179.9,1.7990000000000002,NA,No,Yes,Normal,1,60,Tonic-Clonic,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,Yes,No,N/A,Generalized
+59.0,Female,,171.7,1.7169999999999999,On Medication,No,Yes,Abnormal,0,30,Focal,Yes,No,Yes,No,Yes,No,No,No,No,Yes,No,Yes,No,Yes,No,Yes,No,No,N/A,Focal
+10.0,,"""70.3""",170.5,1.705,On Medication,No,Yes,Normal,2,90,Generalized,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Focal
+34.0,Male,"""39.7""",170.9,1.709,On Medication,No,Yes,Not Done,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,Yes,Yes,No,No,No,Yes,No,N/A,Generalized
+76.0,Male,,163.8,1.6380000000000001,Not on Medication,No,Yes,Normal,0,60,Focal,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+,Female,"""61.2""",150.4,1.504,On Medication,,Yes,Normal,2,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,N/A,Generalized
+55.0,Male,"""39.6""",169.8,1.6980000000000002,On Medication,,Yes,Not Done,1,30,Tonic-Clonic,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+,Male,"""76.2""",169.9,1.699,On Medication,No,No,Not Done,0,30,Focal,Yes,No,Yes,No,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,N/A,Focal
+,Male,"""83.8""",153.3,1.5330000000000001,On Medication,No,Yes,Normal,5,120,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,No,Yes,No,N/A,Generalized
+22.0,Male,"""53.4""",165.2,1.652,On Medication,No,Yes,Abnormal,0,120,Focal,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Focal
+77.0,Other,"""70.2""",167.8,1.6780000000000002,On Medication,No,Yes,Abnormal,5,30,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+73.0,Female,"""51.0""",178.8,1.788,On Medication,No,Yes,Normal,5,60,Focal,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+,Male,"""24.9""",154.1,1.541,Not on Medication,No,Yes,Not Done,0,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,Yes,No,No,No,N/A,Generalized
+,Female,"""53.8""",170.6,1.706,On Medication,No,Yes,Not Done,1,60,Absence,No,Yes,No,No,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,N/A,Focal
+16.0,Male,"""58.1""",183.7,1.837,On Medication,No,Yes,Normal,10,30,Generalized,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+60.0,Female,"""38.9""",179.2,1.7919999999999998,,,Yes,Abnormal,0,60,Generalized,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+39.0,Male,,163.2,1.632,Not on Medication,No,Yes,Abnormal,2,90,Generalized,Yes,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+,Female,,155.7,1.557,Not on Medication,No,Yes,Normal,0,30,Focal,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+65.0,femle,"""33.8""",149.7,1.4969999999999999,On Medication,No,Yes,Abnormal,5,120,Tonic-Clonic,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+70.0,Male,"""54.7""",161.9,1.619,Not on Medication,No,Yes,Abnormal,1,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+64.0,Male,,159.9,1.599,NA,No,Yes,Abnormal,0,90,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+57.0,Female,"""59.2""",151.5,1.515,,No,Yes,Normal,3,60,Generalized,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+77.0,male ,"""78.0""",168.1,1.681,On Medication,No,Yes,Abnormal,0,30,Focal,Yes,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+6.0,Female,,161.9,1.619,,No,Yes,Normal,5,30,Generalized,No,Yes,No,Yes,No,No,No,Yes,No,No,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+56.0,Male,"""61.6""",147.3,1.473,On Medication,No,Yes,Abnormal,5,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+42.0,Male,"""76.5""",163.0,1.63,Not on Medication,No,Yes,Not Done,0,60,Generalized,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+78.0,Male,"""46.2""",175.1,1.751,On Medication,No,Yes,Not Done,0,30,Focal,No,Yes,Yes,No,No,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+4.0,Female,"""69.8""",170.3,1.703,,Yes,Yes,Abnormal,5,90,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+12.0,Male,"""76.6""",148.7,1.4869999999999999,Not on Medication,No,No,Abnormal,0,30,Tonic-Clonic,No,Yes,Yes,Yes,No,No,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+3.0,Female,"""59.5""",158.0,1.58,Not on Medication,No,Yes,Not Done,1,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,Yes,N/A,Generalized
+35.0,Male,"""43.4""",162.4,1.624,NA,No,Yes,Abnormal,1,30,Focal,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,No,Yes,No,No,No,No,N/A,Focal
+74.0,Male,,161.1,1.611,On Medication,No,Yes,Normal,10,60,Focal,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+6.0,Female,"""85.6""",160.5,1.605,On Medication,No,Yes,Abnormal,0,90,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+61.0,FEMALE,"""82.3""",167.2,1.672,Not on Medication,No,Yes,Abnormal,0,60,Tonic-Clonic,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+67.0,Male,"""72.4""",168.6,1.686,On Medication,No,Yes,Normal,0,60,Focal,Yes,Yes,No,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+36.0,Female,"""81.4""",153.0,1.53,,No,Yes,Normal,1,60,Focal,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Focal
+,Male,"""57.7""",159.9,1.599,Not on Medication,No,Yes,Normal,1,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,Yes,No,N/A,Generalized
+,Male,"""57.9""",160.3,1.6030000000000002,On Medication,No,Yes,Normal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+56.0,Male,"""63.7""",135.5,1.355,On Medication,No,No,Normal,1,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+63.0,,"""26.4""",161.2,1.6119999999999999,On Medication,No,No,Normal,1,90,Generalized,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Generalized
+61.0,Female,"""49.5""",142.2,1.422,On Medication,No,Yes,Not Done,1,90,Focal,Yes,No,Yes,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,N/A,Focal
+,Male,"""77.1""",178.1,1.781,Not on Medication,No,No,Not Done,0,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+43.0,Male,"""68.9""",168.7,1.6869999999999998,On Medication,No,Yes,Normal,5,30,Generalized,No,Yes,No,Yes,Yes,No,No,No,No,Yes,No,Yes,No,No,Yes,No,No,No,N/A,Generalized
+14.0,male ,"""70.4""",155.1,1.551,On Medication,No,No,Not Done,0,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,No,Yes,No,No,No,No,No,N/A,Generalized
+21.0,Female,"""69.8""",154.0,1.54,On Medication,No,No,Abnormal,10,30,Focal,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Focal
+,Female,"""57.6""",165.8,1.6580000000000001,Not on Medication,Yes,Yes,Abnormal,0,30,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+64.0,,,164.7,1.6469999999999998,On Medication,Yes,Yes,Abnormal,1,60,Focal,Yes,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Focal
+37.0,male ,"""69.1""",153.4,1.534,On Medication,No,Yes,Normal,2,30,Focal,Yes,No,Yes,No,No,No,Yes,No,Yes,Yes,No,Yes,Yes,No,No,No,No,No,N/A,Focal
+52.0,FEMALE,"""64.9""",165.6,1.656,Not on Medication,No,Yes,Abnormal,0,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,Yes,No,N/A,Generalized
+71.0,Male,"""88.0""",151.4,1.514,Not on Medication,No,Yes,Abnormal,0,90,Generalized,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+5.0,Female,"""72.5""",179.3,1.7930000000000001,On Medication,Yes,Yes,Abnormal,3,30,Tonic-Clonic,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,N/A,Generalized
+59.0,Female,"""39.7""",167.4,1.6740000000000002,On Medication,No,Yes,Abnormal,0,30,Focal,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Focal
+12.0,,"""50.3""",166.3,1.663,Not on Medication,No,Yes,Normal,2,90,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,Yes,N/A,Generalized
+41.0,Female,"""56.5""",160.5,1.605,On Medication,Yes,Yes,Abnormal,2,60,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+15.0,Female,"""62.5""",158.5,1.585,On Medication,Yes,Yes,Abnormal,2,90,Generalized,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Yes,No,Yes,No,Yes,No,No,N/A,Generalized
+52.0,Male,,141.4,1.4140000000000001,,No,Yes,Normal,1,60,Focal,Yes,Yes,No,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,N/A,Focal
+1.0,Female,"""80.8""",162.2,1.6219999999999999,Not on Medication,No,Yes,Abnormal,5,60,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,No,No,No,No,Yes,N/A,Generalized
+70.0,Male,"""93.6""",142.8,1.4280000000000002,On Medication,No,Yes,Abnormal,1,90,Focal,No,No,Yes,No,No,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,N/A,Focal
+53.0,Female,"""60.5""",165.0,1.65,On Medication,,Yes,Abnormal,2,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,N/A,Generalized
+7.0,Male,"""58.8""",164.4,1.6440000000000001,On Medication,No,Yes,Not Done,0,60,Generalized,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,No,No,No,Yes,N/A,Generalized
+25.0,Female,"""49.2""",147.8,1.4780000000000002,On Medication,,Yes,Abnormal,10,30,Focal,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,Yes,No,N/A,Focal
+67.0,,"""79.5""",167.5,1.675,On Medication,No,No,Normal,0,60,Tonic-Clonic,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,No,No,No,Yes,Yes,No,N/A,Generalized
+47.0,Male,"""46.1""",176.0,1.76,Not on Medication,No,Yes,Not Done,0,60,Generalized,No,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+80.0,femle,"""51.2""",177.4,1.774,On Medication,No,Yes,Normal,0,60,Focal,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+57.0,Female,"""103.8""",175.4,1.754,On Medication,No,Yes,Abnormal,3,30,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,N/A,Generalized
+,Female,"""61.0""",159.6,1.5959999999999999,On Medication,No,Yes,Abnormal,10,60,Focal,Yes,Yes,No,No,No,No,No,Yes,No,Yes,Yes,Yes,Yes,No,No,No,No,No,N/A,Focal
+27.0,,"""31.2""",167.1,1.671,Not on Medication,No,Yes,Normal,3,120,Generalized,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Generalized
+35.0,Female,"""98.8""",177.9,1.7790000000000001,Not on Medication,No,Yes,Normal,10,120,Focal,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+71.0,FEMALE,,161.1,1.611,Not on Medication,,Yes,Abnormal,1,30,Focal,Yes,No,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+,FEMALE,"""57.6""",165.2,1.652,On Medication,No,Yes,Normal,2,60,Generalized,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+37.0,Male,"""92.6""",160.4,1.604,On Medication,No,Yes,Abnormal,3,90,Generalized,No,Yes,Yes,No,No,No,No,No,No,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+57.0,Male,"""76.7""",154.7,1.547,Not on Medication,Yes,Yes,Normal,0,30,Focal,Yes,Yes,No,No,Yes,No,Yes,Yes,Yes,No,No,No,Yes,No,No,No,No,Yes,N/A,Focal
+63.0,Male,"""63.2""",169.3,1.693,On Medication,No,Yes,Normal,0,30,Generalized,Yes,No,Yes,No,Yes,No,Yes,Yes,No,No,Yes,No,No,Yes,No,No,No,No,N/A,Focal
+16.0,Male,"""51.6""",179.6,1.796,On Medication,No,Yes,Abnormal,5,30,Focal,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,No,No,N/A,Focal
+78.0,Female,"""66.1""",154.8,1.548,On Medication,,Yes,Normal,3,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,No,No,No,No,Yes,No,N/A,Generalized
+31.0,Male,"""68.0""",166.8,1.6680000000000001,On Medication,Yes,Yes,Normal,2,60,Generalized,No,No,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,No,No,No,No,N/A,Focal
+21.0,FEMALE,"""70.4""",161.2,1.6119999999999999,On Medication,Yes,Yes,Abnormal,1,60,Focal,Yes,No,No,No,Yes,No,No,Yes,Yes,No,No,No,No,No,No,Yes,No,No,N/A,Focal
+40.0,Male,"""40.9""",155.9,1.5590000000000002,On Medication,No,Yes,Normal,0,60,Generalized,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Yes,No,No,No,No,No,Yes,No,No,N/A,Generalized
+71.0,Male,"""78.4""",164.1,1.641,Not on Medication,No,Yes,Normal,2,30,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,No,No,No,No,No,No,No,N/A,Generalized
+2.0,Male,"""70.7""",161.0,1.61,Not on Medication,No,Yes,Normal,10,90,Generalized,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Yes,No,No,No,No,No,No,No,Yes,N/A,Generalized
+71.0,Male,"""65.0""",155.9,1.5590000000000002,On Medication,No,No,Normal,2,30,Generalized,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,N/A,Generalized
+53.0,Female,"""92.8""",172.6,1.726,On Medication,,Yes,Not Done,0,60,Generalized,No,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Yes,No,No,No,No,No,N/A,Focal
+29.0,Female,"""41.1""",155.8,1.558,Not on Medication,No,Yes,Abnormal,1,60,Focal,No,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,No,No,Yes,Yes,No,No,No,No,N/A,Generalized
+60.0,Female,"""88.8""",151.8,1.518,On Medication,No,Yes,Normal,0,90,Tonic-Clonic,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,No,N/A,Generalized
+16.0,Male,"""74.4""",159.7,1.597,On Medication,Yes,Yes,Abnormal,0,30,Generalized,No,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+20.0,Male,"""71.5""",161.5,1.615,On Medication,No,Yes,Abnormal,0,60,Focal,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+64.0,,"""52.7""",183.4,1.834,Not on Medication,No,Yes,Normal,1,120,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,N/A,Generalized
+38.0,Female,"""59.1""",165.7,1.6569999999999998,Not on Medication,No,Yes,Normal,1,90,Focal,Yes,No,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+35.0,Female,"""76.4""",159.2,1.5919999999999999,On Medication,Yes,Yes,Normal,1,30,Generalized,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,N/A,Generalized
+54.0,Male,"""35.0""",160.4,1.604,Not on Medication,Yes,Yes,Not Done,10,30,Tonic-Clonic,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Yes,No,No,No,No,No,N/A,Generalized
+19.0,Male,"""93.3""",146.6,1.466,On Medication,No,Yes,Not Done,2,30,Focal,Yes,No,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Focal
+25.0,Male,"""66.3""",161.2,1.6119999999999999,On Medication,No,Yes,Normal,1,90,Focal,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+66.0,Male,"""57.2""",157.3,1.5730000000000002,On Medication,No,Yes,Normal,0,60,Generalized,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Yes,No,No,No,No,No,No,N/A,Generalized
+18.0,FEMALE,"""62.8""",168.5,1.685,,,Yes,Abnormal,1,60,Tonic-Clonic,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,No,No,No,No,No,No,N/A,Generalized
+36.0,femle,"""69.2""",168.3,1.683,On Medication,No,Yes,Abnormal,3,30,Generalized,Yes,No,No,No,Yes,Yes,No,Yes,Yes,Yes,No,No,No,No,No,No,No,No,N/A,Generalized
+54.0,Female,"""73.9""",168.0,1.68,On Medication,,Yes,Normal,2,90,Focal,Yes,Yes,No,Yes,Yes,No,No,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+44.0,,"""55.1""",171.7,1.7169999999999999,Not on Medication,No,Yes,Not Done,0,60,Focal,No,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,No,No,No,Yes,No,No,No,No,N/A,Focal
+,Female,"""50.9""",169.4,1.694,On Medication,,Yes,Abnormal,10,120,Focal,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,No,Yes,No,No,No,No,N/A,Focal

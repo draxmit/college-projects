@@ -1,0 +1,790 @@
+---
+title: "Epilepsy Type Classification"
+output:
+  pdf_document:
+    toc: true
+    toc_depth: 3
+    keep_tex: true
+  html_document:
+    toc: true
+    toc_float: true
+    toc_depth: 3
+  word_document:
+    toc: true
+    toc_depth: 3
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+# REPRODUCIBILITY SETUP
+set.seed(123)
+RNGkind("Mersenne-Twister", "Inversion", "Rejection")
+options(contrasts = c("contr.treatment", "contr.poly"))
+force_levels <- function(x) factor(x, levels = sort(unique(x)))
+
+# PLEASE SELECT NO IF THERE IS A POPUP
+install.packages(
+  c("tidyverse", "pROC", "rjags", "coda", "loo", "caret"),
+  ask = FALSE
+)
+
+library(tidyverse)
+library(pROC)
+library(rjags)
+library(coda)
+library(loo)
+library(caret)
+```
+
+# 1. Load Data
+Data taken from [Epilepsy Classification Dataset](https://kaggle.com/datasets/d33a46b1eadbfeba6ed19c52051e48ba6024388b71b35ebb101560e6e861c348)
+```{r}
+df <- read.csv("epilepsyDirty.csv", sep=",")
+```
+
+# 2. Preprocessing {.tabset}
+
+## 2.1 Remove Duplicates if any
+```{r}
+df <- df |> distinct()
+```
+
+## 2.2 Drop Redundant Column (HeightM)
+```{r}
+cor(df$Height, df$HeightM)
+df <- df |> select(-HeightM)
+```
+
+## 2.3 Fix Weight (remove quotes and convert to numeric)
+```{r}
+df$Weight <- df$Weight |>
+as.character() |>
+str_replace_all('"', '') |>
+as.numeric()
+```
+
+## 2.4 Fix Gender Types
+```{r}
+df$Gender <- df$Gender |>
+as.character() |>
+str_trim() |>
+recode(
+"male"="Male", "Male"="Male",
+"female"="Female", "FEMALE"="Female", "femle"="Female",
+"nan"=NA_character_
+)
+```
+
+## 2.5 Replace Hidden Missing
+```{r}
+cat_cols <- names(df)[!sapply(df, is.numeric)]
+
+for (col in cat_cols) {
+  cat("\n=== ", col, " ===")
+  print(table(df[[col]], useNA = "ifany"))
+}
+```
+
+```{r}
+df$Gender <- trimws(as.character(df$Gender))
+df$Gender[df$Gender == ""] <- NA
+
+df$Medication.Status <- trimws(as.character(df$Medication.Status))
+df$Medication.Status[df$Medication.Status %in% c("", " ", "NA")] <- NA
+
+df$Alcohol.or.Drug.Use <- trimws(as.character(df$Alcohol.or.Drug.Use))
+df$Alcohol.or.Drug.Use[df$Alcohol.or.Drug.Use == ""] <- NA
+```
+
+## 2.6 Remove Meaningless Column
+```{r}
+df <- df |> select(-ConstantCol)
+```
+
+## 2.7 Handle Unsensible Outlier
+```{r}
+df$Age[df$Age == 999] <- NA
+```
+
+## 2.8 Impute missing numeric values with median
+```{r}
+num_cols <- names(df)[sapply(df, is.numeric)]
+
+for (c in num_cols) {
+  df[[c]][is.na(df[[c]])] <- median(df[[c]], na.rm = TRUE)
+}
+```
+
+
+## 2.9 Impute missing categorical values with mode
+```{r}
+cat_cols <- names(df)[!sapply(df, is.numeric)]
+
+get_mode <- function(v) {
+  uniq <- unique(v[!is.na(v)])
+  uniq[which.max(tabulate(match(v, uniq)))]
+}
+
+for (c in cat_cols) {
+  mode_val <- get_mode(df[[c]])
+  df[[c]][is.na(df[[c]])] <- mode_val
+}
+```
+
+## 2.10 Encoding
+
+```{r}
+scale_cols <- c("Age","Weight","Height","Seizure.Duration","Seizure.Frequency")
+
+bool_cols <- c(
+  "Alcohol.or.Drug.Use","EEG.Abnormality.Detected","Aura.Before.Seizure",
+  "Loss.of.Consciousness","Muscle.Stiffness","Jerky.Movements","Eye.Rolling",
+  "Blank.Stare.Episodes","Postictal.Confusion",
+  "Stress.or.Anxiety.Before.Episode","Lack.of.Sleep.Before.Episode",
+  "Flashing.Lights.Sensitivity","Loud.Sound.Sensitivity",
+  "Missed.Medication","Family.History.of.Epilepsy","Head.Injury.History",
+  "Brain.Tumor","History.of.Stroke","Genetic.Disorder",
+  "Developmental.Delay..in.Children.", "Medication.Status"
+)
+
+cat_cols <- c("Gender","MRI.CT.Scan.Result","Seizure.Type")
+
+df[cat_cols] <- lapply(df[cat_cols], force_levels)
+
+attr(df, "terms") <- NULL
+
+mm <- model.matrix(~ . -1, data = df[cat_cols])
+
+df <- bind_cols(
+  df %>% select(-all_of(cat_cols)),
+  as.data.frame(mm)
+)
+
+df <- df %>% rename_with(make.names)
+
+bool_map <- function(x){
+  x <- tolower(as.character(x))
+  dplyr::recode(x,
+    "yes"=1, "true"=1, "on medication"=1,
+    "no"=0, "false"=0, "not on medication"=0,
+    .default = NA_real_
+  )
+}
+
+df[bool_cols] <- lapply(df[bool_cols], bool_map)
+
+df$Epilepsy.Type <- recode(df$Epilepsy.Type,
+                           "Focal" = 0,
+                           "Generalized" = 1) %>% as.numeric()
+```
+
+
+## 2.11 Scaling Continuous Variables
+
+```{r}
+scale_cols <- c("Age","Weight","Height","Seizure.Duration","Seizure.Frequency")
+
+df[scale_cols] <- scale(df[scale_cols])
+```
+
+## 2.12 Final Preview
+```{r}
+head(df)
+```
+
+# 3. Prepare Predictor Matrix
+
+```{r}
+df_mod <- df |> drop_na(Epilepsy.Type)
+
+y <- df_mod$Epilepsy.Type
+
+X <- df_mod %>%
+  select(-Epilepsy.Type) %>%
+  mutate(across(everything(), as.numeric)) %>%
+  as.matrix()
+
+N <- nrow(X)
+P <- ncol(X)
+```
+
+# 4. Logistic JAGS Model
+## 4.1 Normal Prior
+```{r}
+model_normal <- "
+model {
+  for (i in 1:N) {
+    y[i] ~ dbern(p[i])
+    logit(p[i]) <- alpha + inprod(beta[], X[i, ])
+
+    loglik[i] <- y[i] * log(p[i] + 1e-12) +
+                 (1 - y[i]) * log(1 - p[i] + 1e-12)
+  }
+
+  alpha ~ dnorm(0, 0.01)
+  for (j in 1:P) {
+    beta[j] ~ dnorm(0, 0.01)
+  }
+}
+"
+writeLines(model_normal, "model_normal.txt")
+
+```
+
+## 4.2 Lasso (Laplace Prior)
+```{r}
+model_lasso <- "
+model {
+  for (i in 1:N) {
+    y[i] ~ dbern(p[i])
+    logit(p[i]) <- alpha + inprod(beta[], X[i, ])
+
+    loglik[i] <- y[i] * log(p[i] + 1e-12) +
+                 (1 - y[i]) * log(1 - p[i] + 1e-12)
+  }
+
+  alpha ~ dnorm(0, 0.01)
+  for (j in 1:P) {
+    beta[j] ~ ddexp(0, lambda)
+  }
+  lambda ~ dexp(1.0)
+}
+"
+writeLines(model_lasso, "model_lasso.txt")
+```
+
+## 4.3 Wide Normal Prior
+```{r}
+model_wide <- "
+model {
+  for (i in 1:N) {
+    y[i] ~ dbern(p[i])
+    logit(p[i]) <- alpha + inprod(beta[], X[i, ])
+
+    loglik[i] <- y[i] * log(p[i] + 1e-12) +
+                 (1 - y[i]) * log(1 - p[i] + 1e-12)
+  }
+
+  alpha ~ dnorm(0, 0.001)
+  for (j in 1:P) {
+    beta[j] ~ dnorm(0, 0.001)
+  }
+}
+"
+writeLines(model_wide, "model_wide.txt")
+```
+
+
+# 5. Fit Models
+```{r}
+inits_list <- list(
+  list(.RNG.name="base::Mersenne-Twister", .RNG.seed=1),
+  list(.RNG.name="base::Mersenne-Twister", .RNG.seed=2),
+  list(.RNG.name="base::Mersenne-Twister", .RNG.seed=3)
+)
+
+data_jags   <- list(X = X, y = y, N = N, P = P)
+params_main <- c("alpha", "beta")
+params_ll   <- c("loglik")
+
+model_files <- c(
+  Normal = "model_normal.txt",
+  LASSO  = "model_lasso.txt",
+  Wide   = "model_wide.txt"
+)
+
+models     <- list()
+samples    <- list()
+ll_samples <- list()
+
+for (m in names(model_files)) {
+  jm <- jags.model(
+    file     = model_files[m],
+    data     = data_jags,
+    n.chains = 3,
+    n.adapt  = 1000,
+    inits    = inits_list
+  )
+  
+  update(jm, 2000)
+  
+  models[[m]]     <- jm
+  samples[[m]]    <- coda.samples(jm, params_main, n.iter = 4000)
+  ll_samples[[m]] <- coda.samples(jm, params_ll,   n.iter = 2000)
+}
+```
+
+## 5.1 Frequentist Logistic Regression (Non-Bayesian)
+```{r}
+glm_fit <- glm(Epilepsy.Type ~ ., data = df_mod, family = binomial())
+
+glm_probs <- predict(glm_fit, type = "response")
+glm_preds <- ifelse(glm_probs > 0.5, 1, 0)
+
+true_factor <- factor(y,  levels = c(0,1), labels = c("Focal","Generalized"))
+pred_factor <- factor(glm_preds, levels = c(0,1), labels = c("Focal","Generalized"))
+
+glm_report <- confusionMatrix(pred_factor, true_factor, positive = "Generalized")
+
+glm_metrics <- list(
+  Accuracy  = glm_report$overall["Accuracy"],
+  Precision = glm_report$byClass["Pos Pred Value"],
+  Recall    = glm_report$byClass["Sensitivity"],
+  F1        = 2 * (glm_report$byClass["Pos Pred Value"] *
+                   glm_report$byClass["Sensitivity"]) /
+              (glm_report$byClass["Pos Pred Value"] +
+               glm_report$byClass["Sensitivity"])
+)
+
+glm_metrics
+```
+
+
+# 6. Diagnostics
+## 6.1 Coefficients and Intervals
+```{r}
+extract_posterior_summary <- function(samples) {
+  params <- colnames(samples[[1]])
+  out <- data.frame(
+    Parameter = params,
+    MeanCI    = NA,
+    Significant = NA,
+    stringsAsFactors = FALSE
+  )
+  
+  for (p in params) {
+    draws <- unlist(lapply(samples, function(ch) as.matrix(ch)[, p]))
+    mu <- mean(draws)
+    ci <- quantile(draws, c(0.025, 0.975))
+    out$MeanCI[out$Parameter == p] <- sprintf("%.2f; [%.2f, %.2f]", mu, ci[1], ci[2])
+    out$Significant[out$Parameter == p] <- (ci[1] > 0 & ci[2] > 0) | (ci[2] < 0)
+  }
+  
+  out
+}
+
+posterior_tables <- lapply(names(samples), function(m) {
+  df <- extract_posterior_summary(samples[[m]])
+  df$Model <- paste0("Bayesian_", m)
+  df
+})
+
+coef_est <- coef(glm_fit)
+coef_ci  <- confint(glm_fit)
+
+glm_summary <- data.frame(
+  Parameter = names(coef_est),
+  MeanCI = sprintf("%.2f; [%.2f, %.2f]",
+                   coef_est, coef_ci[,1], coef_ci[,2]),
+  Significant = (coef_ci[,1] * coef_ci[,2]) > 0,
+  Model = "Frequentist_GLM",
+  stringsAsFactors = FALSE
+)
+
+real_names <- names(coef(glm_fit))
+
+rename_params <- function(df, real) {
+  df$Parameter[df$Parameter == "alpha"] <- real[1]
+  for (i in 2:length(real)) {
+    df$Parameter[df$Parameter == paste0("beta[", i-1, "]")] <- real[i]
+  }
+  df
+}
+
+posterior_tables <- lapply(posterior_tables, rename_params, real = real_names)
+glm_summary      <- rename_params(glm_summary,      real = real_names)
+
+final_table <- do.call(rbind, c(posterior_tables, list(glm_summary)))
+final_table <- final_table[, c("Model", "Parameter", "MeanCI", "Significant")]
+
+final_table
+```
+
+## 6.2 Information Criterion
+```{r}
+ll_matrices <- lapply(ll_samples, function(x) do.call(rbind, x))
+
+dic_list <- lapply(models, function(jm) dic.samples(jm, n.iter = 2000))
+ic_list  <- lapply(ll_matrices, loo::waic)
+loo_list <- lapply(ll_matrices, loo::loo)
+load(".RData")
+evaluate_IC <- function(dic, waic, loo) {
+  list(
+    DIC  = mean(dic$deviance),
+    WAIC = waic$estimates["waic",  "Estimate"],
+    LOO  = loo$estimates["looic", "Estimate"]
+  )
+}
+
+ic_table <- do.call(
+  rbind,
+  lapply(names(models), function(m) {
+    cbind(
+      Model = m,
+      as.data.frame(evaluate_IC(dic_list[[m]], ic_list[[m]], loo_list[[m]]))
+    )
+  })
+)
+
+ic_table
+```
+
+## 6.3 Feature Importance
+
+```{r}
+scale01 <- function(x) {
+  if (all(is.na(x))) return(x)
+  rng <- range(x, na.rm = TRUE)
+  if (rng[1] == rng[2]) {
+    return(ifelse(is.na(x), NA_real_, 0))
+  }
+  (x - rng[1]) / (rng[2] - rng[1])
+}
+
+extract_beta <- function(mcmc_list, X) {
+  draws <- do.call(rbind, lapply(mcmc_list, as.matrix))
+
+  beta_cols <- grep("^beta", colnames(draws), value = TRUE)
+  beta_mat  <- draws[, beta_cols, drop = FALSE]
+
+  colnames(beta_mat) <- colnames(X)
+
+  beta_mat
+}
+
+importance_absolute <- function(beta_matrix) {
+  colMeans(abs(beta_matrix))
+}
+
+importance_nonzero_prob <- function(beta_matrix, eps = 0.01) {
+  colMeans(abs(beta_matrix) > eps)
+}
+
+importance_standardized <- function(beta_matrix, X) {
+  sd_x <- apply(X, 2, sd)
+  colMeans(abs(beta_matrix)) * sd_x
+}
+
+posterior_signs <- function(beta_matrix) {
+  m <- colMeans(beta_matrix)
+  ifelse(m > 0, "+", "-")
+}
+
+freq_importance <- function(glm_fit, X) {
+
+  glm_coefs <- coef(glm_fit)[-1]        
+  glm_names <- names(glm_coefs)
+
+  aligned <- rep(NA_real_, length(colnames(X)))
+  names(aligned) <- colnames(X)
+
+  matched <- intersect(glm_names, colnames(X))
+  aligned[matched] <- glm_coefs[matched]
+
+  sd_x  <- apply(X, 2, sd)
+  imp   <- abs(aligned * sd_x)
+
+  imp[is.na(imp)] <- 0
+
+  imp
+}
+
+freq_signs <- function(glm_fit, X) {
+
+  glm_coefs <- coef(glm_fit)[-1]
+  glm_names <- names(glm_coefs)
+
+  aligned <- rep("", length(colnames(X)))
+  names(aligned) <- colnames(X)
+
+  matched <- intersect(glm_names, colnames(X))
+
+  vals <- glm_coefs[matched]
+  aligned[matched] <- ifelse(vals > 0, "+", "-")
+  aligned[is.na(vals)] <- ""
+
+  aligned
+}
+
+beta1 <- extract_beta(samples$Normal, X)
+beta2 <- extract_beta(samples$LASSO,  X)
+beta3 <- extract_beta(samples$Wide,   X)
+
+imp1_raw <- importance_absolute(beta1)
+sign1    <- posterior_signs(beta1)
+
+imp2_raw <- importance_nonzero_prob(beta2)
+sign2    <- posterior_signs(beta2)
+
+imp3_raw <- importance_standardized(beta3, X)
+sign3    <- posterior_signs(beta3)
+
+imp4_raw <- freq_importance(glm_fit, X)
+sign4    <- freq_signs(glm_fit, X)
+
+imp1_s <- scale01(imp1_raw)
+imp2_s <- scale01(imp2_raw)
+imp3_s <- scale01(imp3_raw)
+imp4_s <- scale01(imp4_raw)
+
+prepend_sign <- function(sign_vec, imp_vec) {
+  fmt <- sprintf("%.4f", imp_vec)
+  out <- paste0(sign_vec, fmt)
+  names(out) <- names(imp_vec)
+  out
+}
+
+imp1_final <- prepend_sign(sign1, imp1_s)
+imp2_final <- prepend_sign(sign2, imp2_s)
+imp3_final <- prepend_sign(sign3, imp3_s)
+imp4_final <- prepend_sign(sign4, imp4_s)
+
+all_features <- colnames(X)
+
+importance_table <- data.frame(
+  Feature     = all_features,
+  NormalPrior = imp1_final[all_features],
+  LassoPrior  = imp2_final[all_features],
+  WidePrior   = imp3_final[all_features],
+  Frequentist = imp4_final[all_features],
+  row.names = NULL
+)
+
+importance_table <- importance_table[
+  order(-imp1_s[all_features]),
+]
+
+options(max.print = 1e9, width = 10000)
+importance_table
+```
+
+## 6.4 Trace Plots
+```{r, fig.width=10, fig.height=6}
+plot_traces <- function(samples, model_name, params = NULL) {
+  param_names <- colnames(samples[[1]])
+  if (is.null(params)) params <- param_names
+  
+  for (p in params) {
+    chain_list <- lapply(samples, function(ch) mcmc(as.matrix(ch)[, p, drop = FALSE]))
+    traceplot(mcmc.list(chain_list),
+              main = paste("Trace:", model_name, "-", p),
+              ylab = p)
+  }
+}
+
+plot_traces(samples$Normal, "Normal Prior")
+plot_traces(samples$LASSO,  "LASSO Prior")
+plot_traces(samples$Wide,   "Wide Normal Prior")
+```
+
+## 6.5 Density
+```{r}
+plot_density_with_labels <- function(samples, model_name, params_to_plot = NULL,
+                                     save_dir = NULL,
+                                     width = NULL, height = NULL, res = NULL) {
+  
+  param_names <- colnames(samples[[1]])
+  if (is.null(params_to_plot)) params_to_plot <- param_names
+  
+  for (param in params_to_plot) {
+    all_draws <- unlist(lapply(samples, function(ch) as.matrix(ch)[, param]))
+    
+    d  <- density(all_draws)
+    ci <- quantile(all_draws, c(0.025, 0.975))
+    mu <- mean(all_draws)
+    
+    plot(d,
+         main = paste("Posterior Density:", model_name, "-", param),
+         xlab = param, ylab = "Density", lwd = 2)
+    
+    ci_idx <- d$x >= ci[1] & d$x <= ci[2]
+    polygon(
+      c(d$x[ci_idx], rev(d$x[ci_idx])),
+      c(d$y[ci_idx], rep(0, sum(ci_idx))),
+      col = rgb(0, 0, 1, 0.25),
+      border = NA
+    )
+    
+    lines(d, lwd = 2)
+    abline(v = mu, lwd = 2, lty = 2, col = "red")
+  }
+}
+
+plot_density_with_labels(samples$Normal, "Model 1 (Normal)")
+plot_density_with_labels(samples$LASSO, "Model 2 (LASSO)")
+plot_density_with_labels(samples$Wide, "Model 3 (Wide Normal)")
+```
+
+## 6.6 Classification Metrics
+```{r}
+# Helper function for classification metrics and ROC Curves
+compute_posterior_prob <- function(samples, X) {
+  draws <- as.matrix(samples)
+  alpha <- draws[, "alpha"]
+  beta  <- draws[, grep("^beta", colnames(draws)), drop=FALSE]
+  
+  linpred <- beta %*% t(X) + alpha
+  p_mean <- colMeans(plogis(linpred))
+  return(p_mean)
+}
+```
+
+
+```{r}
+evaluate_classification <- function(samples, X, y) {
+  p_mean <- compute_posterior_prob(samples, X)
+  pred   <- ifelse(p_mean > 0.5, 1, 0)
+  
+  cm <- confusionMatrix(
+    factor(pred, levels = c(0,1), labels = c("Focal","Generalized")),
+    factor(y,   levels = c(0,1), labels = c("Focal","Generalized")),
+    positive = "Generalized"
+  )
+  
+  prec <- cm$byClass["Pos Pred Value"]
+  rec  <- cm$byClass["Sensitivity"]
+  
+  list(
+    acc  = cm$overall["Accuracy"],
+    prec = prec,
+    rec  = rec,
+    f1   = 2 * (prec * rec) / (prec + rec),
+    report = cm
+  )
+}
+
+res1 <- evaluate_classification(samples$Normal, X, y)
+res2 <- evaluate_classification(samples$LASSO, X, y)
+res3 <- evaluate_classification(samples$Wide, X, y)
+
+classification_table <- data.frame(
+  Model     = c("Bayesian_Normal", "Bayesian_LASSO", "Bayesian_Wide", "Frequentist_GLM"),
+  Accuracy = c(res1$acc, res2$acc, res3$acc, as.numeric(glm_metrics$Accuracy)),
+  Precision = c(res1$prec, res2$prec, res3$prec, as.numeric(glm_metrics$Precision)),
+  Recall = c(res1$rec, res2$rec, res3$rec, as.numeric(glm_metrics$Recall)),
+  F1 = c(res1$f1, res2$f1, res3$f1, as.numeric(glm_metrics$F1))
+)
+
+classification_table
+```
+
+## 6.7 ROC Curves and AUC
+```{r}
+p1 <- compute_posterior_prob(samples$Normal, X)
+p2 <- compute_posterior_prob(samples$LASSO, X)
+p3 <- compute_posterior_prob(samples$Wide, X)
+
+glm_probs <- predict(glm_fit, type = "response")
+
+set.seed(123); roc1 <- roc(y, p1)
+set.seed(123); roc2 <- roc(y, p2)
+set.seed(123); roc3 <- roc(y, p3)
+set.seed(123); roc4 <- roc(y, glm_probs)
+
+cat("AUC - Normal:      ", auc(roc1), "\n")
+cat("AUC - LASSO:       ", auc(roc2), "\n")
+cat("AUC - Wide:        ", auc(roc3), "\n")
+cat("AUC - GLM:         ", auc(roc4), "\n")
+
+plot(roc1, col="#0066FF", lwd=3, main="ROC Curves: Bayesian Models vs GLM",
+     legacy.axes = TRUE)
+lines(roc2, col="#FF0000", lwd=3)
+lines(roc3, col="#009933", lwd=3)
+lines(roc4, col="#8000FF", lwd=3, lty=2)
+
+legend("bottomright",
+       legend = c(
+         paste0("Normal (AUC=", round(auc(roc1),3), ")"),
+         paste0("LASSO (AUC=", round(auc(roc2),3), ")"),
+         paste0("Wide (AUC=", round(auc(roc3),3), ")"),
+         paste0("GLM (AUC=", round(auc(roc4),3), ")")
+       ),
+       col = c("#0066FF", "#FF0000", "#009933", "#8000FF"),
+       lwd = 3,
+       lty = c(1,1,1,2),
+       cex = 0.8)
+```
+
+## 6.8 PPC Plot
+```{r}
+simulate_yrep <- function(samples, X) {
+
+  # Combine JAGS chains (critical fix)
+  draws <- do.call(rbind, lapply(samples, as.matrix))
+  if (is.null(draws)) stop("simulate_yrep(): draws is NULL")
+
+  set.seed(123)
+
+  alpha <- draws[, "alpha"]
+  beta  <- draws[, grep("^beta", colnames(draws)), drop = FALSE]
+
+  p <- plogis(beta %*% t(X) + alpha)
+
+  yrep <- rbinom(length(p), 1, p)
+
+  matrix(yrep, nrow = nrow(draws), ncol = nrow(X))
+}
+
+ppc_binned <- function(samples, X, y, title, nbins = 10) {
+
+  # Combine chains (THE missing fix causing the NULL error)
+  draws <- do.call(rbind, lapply(samples, as.matrix))
+  if (is.null(draws)) stop("ppc_binned(): draws is NULL")
+
+  alpha <- draws[, "alpha"]
+  beta  <- draws[, grep("^beta", colnames(draws)), drop = FALSE]
+
+  S <- nrow(draws)
+  N <- nrow(X)
+
+  p_mat <- plogis(beta %*% t(X) + alpha)
+
+  yrep <- simulate_yrep(samples, X)
+
+  p_mean <- colMeans(p_mat)
+  bins <- cut(
+    p_mean,
+    breaks = quantile(p_mean, seq(0,1,len=nbins+1)),
+    include.lowest = TRUE
+  )
+  b <- as.integer(bins)
+  nb <- max(b)
+
+  obs_rate <- tapply(y, b, mean)
+
+  rep_bin <- matrix(0, nrow = S, ncol = nb)
+  for (j in 1:nb) {
+    idx <- which(b == j)
+    rep_bin[, j] <- rowMeans(yrep[, idx, drop = FALSE])
+  }
+
+  pp_mean <- colMeans(rep_bin)
+
+  plot(1:nb, obs_rate, type="n", ylim=c(0,1),
+       xlab="Bin Index", ylab="Proportion", main=title)
+
+  matplot(t(rep_bin), type="l",
+          col=rgb(0,0,1,0.05), lty=1, lwd=1, add=TRUE)
+
+  lines(1:nb, obs_rate, col="red", lwd=3)
+  lines(1:nb, pp_mean, col="#FF8C00", lwd=3, lty=2)
+
+  points(1:nb, obs_rate, col="red", pch=19)
+  points(1:nb, pp_mean, col="#FF8C00", pch=17)
+
+  legend("bottom", inset=-0.18, horiz=TRUE, bty="n",
+         legend=c("Observed", "Posterior mean", "Posterior samples"),
+         col=c("red", "#FF8C00", rgb(0,0,1,0.3)),
+         lwd=c(3,3,1),
+         lty=c(1,2,1),
+         pch=c(19,17,NA))
+}
+
+ppc_binned(samples$Normal, X, y, "PPC - Model 1 (Normal)")
+ppc_binned(samples$LASSO, X, y, "PPC - Model 2 (LASSO)")
+ppc_binned(samples$Wide, X, y, "PPC - Model 3 (Wide Normal)")
+```
+
+

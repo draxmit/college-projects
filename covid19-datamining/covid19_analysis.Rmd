@@ -1,0 +1,468 @@
+---
+title: "COVID-19 Indonesia — Good Health and Well-Being (SDG 3)"
+author: "Course project team (BINUS)"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+# Importing Necessary Libraries
+```{r}
+library(tidyverse) # For data manipulation (dplyr, tidyr, etc.) and plotting (ggplot2)
+library(ggrepel) # To tidy ggplot text label
+library(ggnewscale) # To highlight covid variants appearance  
+```
+
+
+# Data Exploration and Preprocessing
+
+## Loading the Dataset
+The dataset is taken from https://www.kaggle.com/datasets/hendratno/covid19-indonesia
+```{r}
+data <- read.csv("D:\\Group1_GoodHealthAndWell-Being\\1. raw_dataset.csv", header = TRUE, sep = ",")
+```
+
+## Displaying the First Few Rows
+```{r}
+head(data)
+```
+
+## Displaying the Last Few Rows
+```{r}
+tail(data)
+```
+
+## Checking Dataset Dimensions
+```{r}
+dim(data)
+```
+
+## Summary of the Dataset
+```{r}
+summary(data)
+```
+
+## Selecting Relevant Variables
+The significant columns from which the insights will be extracted from are the followings:
+- Date
+- Total.Cases
+- Total.Deaths
+- Total.Recovered
+- Total.Active.Cases
+- Island
+- Growth.Factor.of.New.Cases
+- Growth.Factor.of.New.Deaths
+- Population Density
+```{r}
+data <- data[c("Date", "Total.Cases", "Total.Deaths", "Total.Recovered", "Total.Active.Cases", 
+               "Island", "Growth.Factor.of.New.Cases", "Growth.Factor.of.New.Deaths", "Population.Density")]
+summary(data)
+```
+
+## Checking for Invalid or Incomplete Data
+
+### Check for Empty Values in Island
+```{r}
+unique(data$Island)
+sum(data$Island == "")
+```
+
+Some rows have an empty string (`""`) in the `Island` column, which is not informative. Since these represent a very small fraction of the dataset and the island attribute is important for analysis, we will remove these rows.
+
+### Remove Rows with Empty Island
+```{r}
+data <- data[data$Island != "", ]
+sum(data$Island == "") 
+```
+
+### Convert Island to Factor Type
+```{r}
+data$Island <- as.factor(data$Island)
+class(data$Island)
+```
+
+### Check for Negative Values in Total Active Cases
+```{r}
+min(data$Total.Active.Cases)
+sum(data$Total.Active.Cases < 0)
+```
+
+Negative values in `Total.Active.Cases` are invalid since case counts cannot be negative. However, the number of such cases is very small. Rather than deleting potentially important rows, we will replace those values with the mean of valid (non-negative) entries to preserve the rest of the data.
+
+### Replace Negative Values in Total Active Cases with Mean
+```{r}
+mean_TotalActiveCases <- mean(data$Total.Active.Cases[data$Total.Active.Cases >= 0], na.rm = TRUE)
+data$Total.Active.Cases[data$Total.Active.Cases < 0] <- mean_TotalActiveCases
+```
+
+### Check for Missing Values in Growth Factor Columns
+```{r}
+summary(data$Growth.Factor.of.New.Cases)
+
+summary(data$Growth.Factor.of.New.Deaths)
+
+sum(is.na(data$Growth.Factor.of.New.Cases))
+sum(is.na(data$Growth.Factor.of.New.Deaths))
+```
+
+There are missing values (`NA`) in both `Growth.Factor.of.New.Cases` and `Growth.Factor.of.New.Deaths`.  
+Given that these are numerical time-based growth indicators, and the median value is stable (1.0 for both), we will fill these missing values using the **median** rather than the mean.  
+This helps reduce distortion from extreme values (e.g., max of 175.0 or 134.5), which could skew the average significantly.
+
+### Handle Missing Values Using Median
+```{r}
+median_gfnc <- median(data$Growth.Factor.of.New.Cases, na.rm = TRUE)
+median_gfnd <- median(data$Growth.Factor.of.New.Deaths, na.rm = TRUE)
+
+data$Growth.Factor.of.New.Cases[is.na(data$Growth.Factor.of.New.Cases)] <- median_gfnc
+data$Growth.Factor.of.New.Deaths[is.na(data$Growth.Factor.of.New.Deaths)] <- median_gfnd
+
+sum(is.na(data$Growth.Factor.of.New.Cases))
+sum(is.na(data$Growth.Factor.of.New.Deaths))
+```
+
+## Categorizing Population Density
+
+Classification Rules:
+- 1 ≤ value < 100      → Category 1  
+- 100 ≤ value < 1000   → Category 2  
+- 1000 ≤ value < 10000 → Category 3  
+- ≥ 10000              → Category 4  
+
+```{r}
+data$PopDensity.Category <- cut(
+  data$Population.Density,
+  breaks = c(1, 100, 1000, 10000, Inf),
+  labels = c("1-100", "100-1000", "1000-10000", ">=10000"),
+  right = FALSE
+)
+```
+
+## Converting The Date to Date Data Type
+```{r}
+data$Date <- as.Date(data$Date, format = "%m/%d/%Y")
+dim(data)
+```
+## Removing Duplicate Rows
+
+### Check for Duplicates
+```{r}
+sum(duplicated(data))
+```
+
+Duplicate rows do not add value to the dataset and may skew aggregated results. Since duplicates can safely be removed, we delete them.
+
+### Remove Duplicated Rows
+```{r}
+data <- data[!duplicated(data), ]
+sum(duplicated(data))
+```
+
+# Summary of The Preprocessed Dataset and Exporting It
+```{r}
+summary(data)
+write.csv(data, "3. cleaned_dataset.csv", row.names = FALSE)
+```
+# Visualizations
+
+## Total Cases, Recovered, Deaths Over Time With Variants Appearance Highlighted
+
+### Variants Timeline
+These datas were taken and curated from https://www.verywellhealth.com/covid-variants-timeline-6741198#toc-b11529-omicron
+```{r}
+appearance_date_strs <- c(
+  "2019-12-01", # L strain
+  "2020-09-01", # Alpha (B.1.1.7)
+  "2020-10-01", # Beta (B.1.351)
+  "2020-11-01", # Gamma (P.1)
+  "2020-07-01", # Epsilon (B.1.427/B.1.429)
+  "2020-09-01", # Kappa (B.1.617.1)
+  "2020-12-01", # Lambda (C.37)
+  "2020-12-01", # Eta (B.1.525)
+  "2021-01-01", # Mu (B.1.621/B.1.621.1)
+  "2021-02-01", # Iota (B.1.526)
+  "2021-02-01", # Zeta (P.2)
+  "2021-03-01", # Delta (B.1.617.2)
+  "2021-11-20", # Omicron (B.1.1.529)
+  "2021-12-01", # Omicron BA.1
+  "2022-03-01", # Omicron BA.2
+  "2022-05-01", # Omicron BA.2.12.1
+  "2022-05-01", # Omicron BA.4/BA.5
+  "2022-08-15", # Omicron XBB/XBB.1
+  "2023-01-15", # Omicron XBB.1.16 (Arcturus)
+  "2023-08-09", # Omicron EG.5 (Eris)
+  "2023-08-23", # Omicron BA.2.86 (Pirola)
+  "2023-12-01"  # Omicron JN.1
+)
+
+plot_labels <- c(
+  "L strain",
+  "Alpha", # Simplified name
+  "Beta",
+  "Gamma",
+  "Epsilon",
+  "Kappa",
+  "Lambda",
+  "Eta",
+  "Mu",
+  "Iota",
+  "Zeta",
+  "Delta",
+  "Omicron (B.1.1.529)",
+  "Omicron BA.1",
+  "Omicron BA.2",
+  "Omicron BA.2.12.1",
+  "Omicron BA.4/BA.5",
+  "Omicron XBB/XBB.1",
+  "Arcturus (XBB.1.16)",
+  "Eris (EG.5)",
+  "Pirola (BA.2.86)",
+  "JN.1"
+)
+
+variant_timeline <- data.frame(
+  appearance_date_str = appearance_date_strs,
+  plot_label = plot_labels,
+  stringsAsFactors = FALSE
+) %>%
+  mutate(
+    appearance_date = as.Date(appearance_date_str)
+  ) %>%
+  select(appearance_date, plot_label) 
+
+print(variant_timeline)
+```
+### Aggregating Features
+```{r}
+covid_aggregate <- data %>%
+  group_by(Date) %>%
+  summarise(
+    Total.Cases = sum(Total.Cases, na.rm = TRUE),
+    Total.Deaths = sum(Total.Deaths, na.rm = TRUE),
+    Total.Recovered = sum(Total.Recovered, na.rm = TRUE)
+  ) %>%
+  ungroup() %>%
+  arrange(Date)
+
+print(covid_aggregate)
+```
+
+### Filtering Variants to The Dataset Range
+```{r}
+min_date_data <- min(covid_aggregate$Date, na.rm = TRUE)
+max_date_data <- max(covid_aggregate$Date, na.rm = TRUE)
+
+variant_timeline <- variant_timeline %>%
+  filter(appearance_date >= min_date_data & appearance_date <= max_date_data)
+
+print(variant_timeline)
+```
+### Reshape The Dataset for Plotting
+```{r}
+covid_aggregate <- covid_aggregate %>%
+  pivot_longer(
+    cols = c("Total.Cases", "Total.Recovered", "Total.Deaths"),
+    names_to = "Metric",
+    values_to = "Count"
+  ) %>%
+  mutate(
+    Metric = factor(Metric, 
+                    levels = c("Total.Cases", "Total.Recovered", "Total.Deaths"),
+                    labels = c("Total Cases", "Total Recovered", "Total Deaths"))
+  )
+
+head(covid_aggregate)
+```
+### Final Visualizations
+```{r}
+line_plot <- ggplot(covid_aggregate, aes(x = Date, y = Count)) +
+  geom_line(aes(color = Metric), linewidth = 1.1) + 
+  scale_color_manual( 
+    name = "Metric Type", 
+    values = c("Total Cases" = "red", "Total Recovered" = "green", "Total Deaths" = "black"),
+    guide = guide_legend(order = 1)
+  ) +
+  ggnewscale::new_scale_color() +
+  geom_vline(
+    data = variant_timeline,
+    aes(xintercept = appearance_date, color = plot_label), 
+    linetype = "dashed",
+    linewidth = 0.8,
+    alpha = 0.7
+  ) +
+  scale_color_viridis_d(
+    name = "COVID-19 Variant Appearance",
+    option = "D",
+    guide = guide_legend(ncol = 2, order = 2)
+  ) +
+  labs(
+    title = "COVID-19 Over Time",
+    subtitle = paste("Data from", format(min_date_data, "%B %Y"), "to", format(max_date_data, "%B %Y"), "\nVariant appearance indicated by colored vertical lines."),
+    x = "Date",
+    y = "Total Count"
+  ) +
+  scale_y_continuous(labels = scales::comma) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(hjust = 0.5, face = "bold", size = 18),
+    plot.subtitle = element_text(hjust = 0.5, size = 11, margin = margin(b = 15)),
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    legend.position = "right",
+    legend.box = "vertical",
+    legend.title = element_text(face = "bold", size = 10),
+    legend.text = element_text(size = 9),
+    legend.spacing.y = unit(0.2, 'cm'),
+    panel.grid.minor = element_blank()
+  )
+
+print(line_plot)
+```
+
+## Growth Factors Across Islands
+The growth factor is too fluctuative and the range is too wide-spread. Thereby, to compare how intense is the growth factor across islands we will constrict it to 2 weeks average per data points (to handle the fluctuation) of the growth factor after log-transformed (to handle the big range).
+
+### New Case
+```{r}
+
+newCase_binned_2wk <- data %>%
+  mutate(Date = as.Date(Date),
+         Week_2 = as.Date(cut(Date, breaks = "2 weeks"))) %>%
+  group_by(Island, Week_2) %>%
+  summarise(Avg_GFCase = mean(`Growth.Factor.of.New.Cases`, na.rm = TRUE),
+            .groups = "drop")
+
+ggplot(newCase_binned_2wk, 
+       aes(x = Week_2, 
+           y = log1p(Avg_GFCase), 
+           color = Island, 
+           group = Island)) +
+  geom_line(size = 1, alpha = 0.8) +
+  geom_hline(yintercept = log1p(1), linetype = "dashed", color = "grey40") +
+  scale_y_continuous(
+    name = "Growth Factor of New Cases (log1p scale)",
+    breaks = log1p(c(0, 0.5, 1, 2, 5, 10)),
+    labels = function(x) round(expm1(x), 2)
+  ) +
+  ggnewscale::new_scale_color() +
+  
+  scale_color_manual(
+    values = c("red4", "purple4", "blue4", "deeppink4")
+  ) +
+  
+  geom_vline( 
+    data = variant_timeline[c(4, 7, 11, 17),],
+    aes(xintercept = appearance_date, color = plot_label),
+    linetype = "dashed",
+    linewidth = 0.8,
+    alpha = 0.7
+  ) +
+  labs(title = "2-Week Average Growth Factor of New COVID-19 Cases per Island",
+       x = "Date (2-Week Intervals)",
+       color = "Island") +
+  theme_bw(base_size = 10) +
+  theme(legend.position = "right",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+Setelah kemunculan varian-varian Delta, Epsilon, Eta, dan Omicron XBB/XBB. 1 terlihat bahwa ada peningkatan secara umum dalam pertumbuhan kasus baru yang menunjukkan bahwa tingkat penyebaran varian ini cukup signifikan.
+```{r}
+summary(data)
+```
+
+### New Deaths
+```{r}
+
+newDeath_binned_2wk <- data %>%
+  mutate(Date = as.Date(Date),
+         Week_2 = as.Date(cut(Date, breaks = "2 weeks"))) %>%
+  group_by(Island, Week_2) %>%
+  summarise(Avg_GFDeath = mean(`Growth.Factor.of.New.Deaths`, na.rm = TRUE),
+            .groups = "drop")
+
+# Plot
+ggplot(newDeath_binned_2wk, 
+       aes(x = Week_2, 
+           y = log1p(Avg_GFDeath), 
+           color = Island, 
+           group = Island)) +
+  geom_line(size = 1, alpha = 0.8) +
+  geom_hline(yintercept = log1p(1), linetype = "dashed", color = "grey40") +
+  scale_y_continuous(
+    name = "Growth Factor of New Deaths (log1p scale)",
+    breaks = log1p(c(0, 0.5, 1, 2, 5, 10)),
+    labels = function(x) round(expm1(x), 2)
+  ) +
+  ggnewscale::new_scale_color() + 
+  scale_color_manual(
+    values = c("red4", "blue4")
+  ) +
+  
+  geom_vline(
+    data = variant_timeline[c(2, 11),], 
+    aes(xintercept = appearance_date, color = plot_label), 
+    linetype = "dashed",
+    linewidth = 0.8,
+    alpha = 0.7
+  ) +
+  labs(title = "2-Week Average Growth Factor of New COVID-19 Deaths per Island",
+       x = "Date (2-Week Intervals)",
+       color = "Island") + 
+  theme_bw(base_size = 10) +
+  theme(legend.position = "right",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+Setelah kemunculan varian-varian Beta dan Delta terlihat bahwa ada peningkatan secara umum dalam pertumbuhan kematian baru yang menunjukkan bahwa tingkat keganasan varian ini cukup signifikan.
+
+## Metrics Across Island
+### Preparing the summary for combined plotting
+```{r}
+island_summary <- data %>%
+  group_by(Island) %>%
+  summarise(
+  `Total Cases` = sum(Total.Cases, na.rm = TRUE),
+  `Total Deaths` = sum(Total.Deaths, na.rm = TRUE),
+  `Total Recovered` = sum(Total.Recovered, na.rm = TRUE)
+  ) %>%
+  pivot_longer(cols = starts_with("Total "), names_to = "Metric", values_to = "Value")
+```
+### The plot
+```{r}
+ggplot(island_summary, aes(x = Island, y = Value, fill = Metric)) +
+  geom_bar(stat = "identity", position = "dodge") +
+  scale_fill_manual(values = c(
+    "Total Cases" = "red",
+    "Total Deaths" = "black",
+    "Total Recovered" = "green"
+  )) + 
+  labs(title = "Cases Rate per Island",
+       x = "Island", y = "Total") +
+  theme_minimal()
+```
+
+## Metrics Across Population Density
+### Preparing the summary for combined plotting
+```{r}
+density_summary <- data %>%
+  group_by(PopDensity.Category) %>%
+  summarise(
+    `Total Cases` = sum(Total.Cases, na.rm = TRUE),
+    `Total Deaths` = sum(Total.Deaths, na.rm = TRUE),
+    `Total Recovered` = sum(Total.Recovered, na.rm = TRUE)
+  ) %>%
+  pivot_longer(cols = starts_with("Total "), names_to = "Metric", values_to = "Value")
+```
+
+### The plot
+```{r}
+ggplot(density_summary, aes(x = PopDensity.Category, y = Value, fill = Metric)) +
+  geom_bar(stat = "identity", position = "dodge") +
+  scale_fill_manual(values = c(
+    "Total Cases" = "red",
+    "Total Deaths" = "black",
+    "Total Recovered" = "green"
+  )) + 
+  labs(title = "Cases Rate per Population Density Category",
+       x = "Population Density Category", y = "Total") +
+  theme_minimal()
+```
+
