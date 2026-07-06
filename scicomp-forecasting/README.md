@@ -12,7 +12,7 @@ production breaches the warehouse capacity — providing a data-driven basis for
 Proudest: the **scientific writing** — a rigorous, reproducible numerical-methods write-up.
 
 ## Contents
-- `production_forecasting_paper.pdf` — full paper.
+- `paper-cover.png` — cover of the paper (full write-up available on request).
 - Reproducible Colab notebook: https://bit.ly/FrederickAllensiusAOLScicom
 
 `Python` · exponential regression · Taylor series · Simpson's rule · root-finding
