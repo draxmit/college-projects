@@ -1,13 +1,14 @@
 # Property Data Sorter
 
-> A menu-driven console app to sort, search, and export a property-listings dataset — with the sorting and
-> searching written from scratch. **Solo** · C.
+> A console app to sort, search, and export property listings — with the sorting and searching written from
+> scratch, generically. C.
 
-## The story
-The assignment wanted "sort and search some data." The easy path is one hard-coded sort; I built the
-*general* version instead. Using **function-pointer comparators**, a single merge-sort routine can order the
-listings by *any* column, ascending or descending — the same idea C's own `qsort` uses. That one design
-choice turned a one-off exercise into a small, reusable engine.
+## The problem
+Browsing property listings means ordering and filtering by whatever field matters at the moment — price,
+number of rooms, location — and doing it quickly over a large table. The naive approach hard-codes one sort;
+the useful approach builds the **general machinery** once. Using **function-pointer comparators**, a single
+merge-sort routine can order the listings by *any* column, ascending or descending — the same idea C's own
+`qsort` uses — turning a one-off task into a small, reusable engine.
 
 ## What it does
 Load property listings (location, city, price, rooms, bathrooms, car parks, type, furnishing) from CSV;

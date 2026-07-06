@@ -1,15 +1,14 @@
 # Agritech Company Database
 
 > A production-grade **relational database** for an agricultural-technology company — outlets, customers,
-> products (crops & fertilizers), orders, deliveries, warehouses, and multi-currency payments.
-> **Solo** technical work (teammates handled the presentation) · MySQL.
+> products (crops & fertilizers), orders, deliveries, warehouses, and multi-currency payments — with
+> correctness enforced in the schema itself. MySQL.
 
-## The story
-The assignment was "design a database for a business." I treated it like a real system: model the whole
-agri-tech operation — from a customer placing an order, to warehouse fulfillment, to a payment settled in a
-foreign currency — and enforce correctness *in the schema itself* so bad data simply can't be inserted. The
-result is 15 normalized tables with regex-validated keys, a proper product hierarchy, and multi-currency
-accounting.
+## The problem
+An agri-tech operation runs on data: a customer places an order, a warehouse fulfills it, a payment settles
+— sometimes in a foreign currency. A sloppy schema lets bad data slip in and quietly corrupt everything
+downstream. So the goal was to model the whole operation *and* make invalid states impossible to insert,
+rather than hoping the application layer catches every mistake.
 
 ## Design highlights
 - **15 fully normalized tables** (master · transaction · junction) with clean referential integrity.
@@ -37,8 +36,7 @@ CRUD app on top.
 - `scenario_queries.sql` — analytical/business queries
 - `ERD.png` — entity-relationship diagram
 - `normalization.xlsx` — normalization analysis (1NF → 3NF)
-- `presentation-cover.png` — presentation cover
-- `report-preview.png` — a sample page from the course report
+- `presentation-cover.png` · `report-preview.png` — write-up previews
 
 ## Run
 ```sql
