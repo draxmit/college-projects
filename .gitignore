@@ -28,6 +28,3 @@ dist/
 
 # OS
 .DS_Store
-
-# Withheld from publication: contains other students' IDs
-agritech-database/report.pdf

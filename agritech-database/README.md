@@ -29,9 +29,7 @@ Proudest: **normalization rigor**. Would improve: stored procedures/triggers/vie
 - `ERD.png` — entity-relationship diagram
 - `normalization.xlsx` — normalization analysis (1NF → 3NF)
 - `presentation.pdf` — project presentation
-
-> The full course report is kept out of this public repo because it lists several classmates' student
-> IDs; it's available privately on request.
+- `report.pdf` — full course report (student IDs masked; author names kept)
 
 ## Run
 ```sql

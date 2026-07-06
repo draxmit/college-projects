@@ -1,6 +1,9 @@
 ---
 title: "COVID-19 Indonesia — Good Health and Well-Being (SDG 3)"
-author: "Course project team (BINUS)"
+author:
+  - "Adhika Gunawan"
+  - "Frederick Allensius"
+  - "Yonggara Halim Senata"
 date: "`r Sys.Date()`"
 output: html_document
 ---
