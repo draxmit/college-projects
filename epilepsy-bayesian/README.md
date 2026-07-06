@@ -31,5 +31,8 @@ Bayesian framing adding calibrated uncertainty and LASSO-style shrinkage.
 ## Run
 Requires [JAGS](https://mcmc-jags.sourceforge.io/) + R. Knit `epilepsy_bayesian.Rmd` (uses `epilepsyDirty.csv`).
 
+## Paper
+`paper-cover.png` — cover of the written paper (full report available on request).
+
 ## Credits
 Built with a **course project team (BINUS)**.

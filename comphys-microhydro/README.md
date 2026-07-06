@@ -12,6 +12,6 @@ LEDs receive stable DC below their safe limits.
 Proudest: the **scientific writing** — framing an engineering design problem as a clean, formal paper.
 
 ## Contents
-- `microhydro_rectifier_paper.pdf` — full paper (methods, derivations, PPE simulation, results).
+- `paper-preview.png` — a page from the paper (full write-up available on request).
 
 `Python (Python Power Electronics)` · rectifier design · ripple analysis · IEEE-style paper

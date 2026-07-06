@@ -26,7 +26,7 @@ flowchart LR
 `R` · `tidyverse` · `ggplot2` · `ggrepel` · `ggnewscale`
 
 ## Files
-`covid19_analysis.Rmd` · `covid19_indonesia_clean.csv` · `infographic.png`
+`covid19_analysis.Rmd` · `covid19_indonesia_clean.csv`
 
 ## Credits
 Built with a **course project team (BINUS)**.

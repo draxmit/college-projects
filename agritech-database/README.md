@@ -28,8 +28,8 @@ Proudest: **normalization rigor**. Would improve: stored procedures/triggers/vie
 - `scenario_queries.sql` — analytical/business queries
 - `ERD.png` — entity-relationship diagram
 - `normalization.xlsx` — normalization analysis (1NF → 3NF)
-- `presentation.pdf` — project presentation
-- `report.pdf` — full course report (student IDs masked; author names kept)
+- `presentation-cover.png` — presentation cover
+- `report-preview.png` — a sample page from the course report
 
 ## Run
 ```sql
