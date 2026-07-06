@@ -12,8 +12,6 @@ where licensing allows.
 | [COVID-19 Data Mining](./covid19-datamining) | EDA / viz | R, ggplot2 | SDG-framed public-health analysis |
 | [Boogle Trie](./boogle-trie) | Data structures | C | Trie dictionary with prefix search |
 | [Property Sorter](./property-sorter) | Algorithms | C | Merge sort + binary search, generic comparators |
-| [Micro-hydro Rectifier](./comphys-microhydro) | Computational physics | Python | IEEE-style paper + simulation |
-| [Production Forecasting](./scicomp-forecasting) | Numerical methods | Python | IEEE-style paper + Colab |
 | [NAR Games](./nar-games) | Data structures | C++ | Tetris + Candy Crush; lab-assistant recruitment qualifier |
 | [HCI Finance App](./hci-finance-app) | UX + mobile | React Native, Firebase | Design → working app |
 
